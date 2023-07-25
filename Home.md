@@ -1,0 +1,10 @@
+Welcome to the SmartYard-Server wiki!
+
+# About
+SmartYard-Server is a completely stand-alone server application for launching intercom and video surveillance services.
+
+# Features
+
+# System requirements
+
+# Contacts
