@@ -9,4 +9,4 @@ SmartYard-Server is a completely stand-alone server application for launching in
 
 # Contacts
 
-# FAQ
+# [FAQ](https://github.com/rosteleset/SmartYard-Server/wiki/FAQ)
