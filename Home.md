@@ -8,3 +8,5 @@ SmartYard-Server is a completely stand-alone server application for launching in
 # System requirements
 
 # Contacts
+
+# FAQ
