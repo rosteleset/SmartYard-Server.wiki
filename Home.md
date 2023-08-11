@@ -7,6 +7,9 @@ SmartYard-Server is a completely stand-alone server application for launching in
 
 # System requirements
 
+#### Network  
+Direct connection of RBT services with hardware devices (IP camera, intercom) is assumed without using NAT
+
 # Contacts
 
 # [FAQ](https://github.com/rosteleset/SmartYard-Server/wiki/FAQ)
