@@ -4,3 +4,6 @@ List of compatible devices
 
 ## Qtech   
 [QDB-27C](https://www.qtech.ru/catalog/ip_doorphone/intercom_panels/qdb_27c/)
+
+---
+more soon  ...
