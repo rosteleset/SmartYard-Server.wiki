@@ -36,4 +36,9 @@ single subscriber:
 * [E12](https://akuvox-rus.ru/produkty/ip-vyzyvnye-paneli/ip-vyzyvnye-paneli-klassa-standart/akuvox-e12w)
 
 ---
+### Intersvyaz
+multisubscriber: 
+* ISCom X1
+
+---
 more soon  ...
