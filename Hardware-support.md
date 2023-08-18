@@ -1,14 +1,39 @@
 List of compatible devices
 ### Beward
-[list](https://github.com/rosteleset/SmartYard-Server/tree/main/server/hw/domophones/beward/dks)
+multisubscriber:  
+* dks15102
+* dks15103
+* dks15103_52701
+* dks15104
+* dks15105
+* dks15122
+* dks15122_52683
+* dks15134
+* dks15374
+* dks85023
+* dks977957
+* dks977969
+
+single subscriber:
+* ds06ap
+* ds06m
+
+[detail list](https://github.com/rosteleset/SmartYard-Server/tree/main/server/hw/domophones/beward/dks)
 
 ---
-### Qtech   
-[QDB-27C-H](https://www.qtech.ru/catalog/ip_doorphone/intercom_panels/qdb_27c_h) (restriction in the operation mode of the gate)
+### Qtech 
+multisubscriber:  
+* [QDB-27C-H](https://www.qtech.ru/catalog/ip_doorphone/intercom_panels/qdb_27c_h) (restriction in the operation mode of the gate)
 
 ---
 ### Rubetek
-[RV-3434](https://rubetek.com/catalog/engineering/cob/mnogoabonentskaya-vyzyvnaya-panel-rv-3434/)
+multisubscriber:
+* [RV-3434](https://rubetek.com/catalog/engineering/cob/mnogoabonentskaya-vyzyvnaya-panel-rv-3434/)
+
+---
+### Akuvox
+single subscriber: 
+* [E12](https://akuvox-rus.ru/produkty/ip-vyzyvnye-paneli/ip-vyzyvnye-paneli-klassa-standart/akuvox-e12w)
 
 ---
 more soon  ...
