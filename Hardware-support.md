@@ -27,7 +27,7 @@ single subscriber:
 ---
 ### Qtech 
 multisubscriber:  
-* [QDB-27C-H](https://www.qtech.ru/catalog/ip_doorphone/intercom_panels/qdb_27c_h) (restriction in the operation mode of the gate)
+* [QDB-27C-H](https://www.qtech.ru/catalog/ip_doorphone/intercom_panels/qdb_27c_h)
 
 ---
 ### Rubetek
