@@ -32,7 +32,7 @@ multisubscriber:
 ---
 ### Rubetek
 multisubscriber:
-* [RV-3434](https://rubetek.com/catalog/engineering/cob/mnogoabonentskaya-vyzyvnaya-panel-rv-3434/)
+* [RV-3434](https://rubetek.com/catalog/engineering/cob/mnogoabonentskaya-vyzyvnaya-panel-rv-3434/) (Partially integrated, we are waiting for improvements from the manufacturer)
 
 ---
 ### Akuvox
@@ -42,7 +42,7 @@ single subscriber:
 ---
 ### Intersvyaz
 multisubscriber: 
-* ISCom X1
+* [ISCom X1 (Sokol rev.2)](https://domofon-sokol.ru/)
 
 ---
 more soon  ...
