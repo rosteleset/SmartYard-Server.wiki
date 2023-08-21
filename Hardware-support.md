@@ -1,5 +1,7 @@
 List of compatible devices
 ### Beward
+
+
 multisubscriber:  
 * dks15102
 * dks15103
@@ -10,7 +12,7 @@ multisubscriber:
 * dks15122_52683
 * dks15134
 * dks15374
-* dks85023
+* dks850230
 * dks977957
 * dks977969
 
@@ -18,7 +20,7 @@ single subscriber:
 * ds06ap
 * ds06m
 
-[detail list](https://github.com/rosteleset/SmartYard-Server/tree/main/server/hw/domophones/beward/dks)
+[detail list](https://github.com/rosteleset/SmartYard-Server/tree/main/server/hw/domophones/beward)
 
 ---
 ### Qtech 
