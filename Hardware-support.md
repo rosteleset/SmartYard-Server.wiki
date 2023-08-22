@@ -27,22 +27,22 @@ single subscriber:
 ---
 ### Qtech 
 multisubscriber:  
-* [QDB-27C-H](https://www.qtech.ru/catalog/ip_doorphone/intercom_panels/qdb_27c_h)
+* [QDB-27C-H](https://www.qtech.ru/catalog/ip_doorphone/intercom_panels/qdb_27c_h) | fw: 227.221.3.76
 
 ---
 ### Rubetek
 multisubscriber:
-* [RV-3434](https://rubetek.com/catalog/engineering/cob/mnogoabonentskaya-vyzyvnaya-panel-rv-3434/) (Partially integrated, we are waiting for improvements from the manufacturer)
+* [RV-3434](https://rubetek.com/catalog/engineering/cob/mnogoabonentskaya-vyzyvnaya-panel-rv-3434/) (Partially integrated, we are waiting for improvements from the manufacturer) | fw: 2023.07.110549004
 
 ---
 ### Akuvox
 single subscriber: 
-* [E12](https://akuvox-rus.ru/produkty/ip-vyzyvnye-paneli/ip-vyzyvnye-paneli-klassa-standart/akuvox-e12w)
+* [E12](https://akuvox-rus.ru/produkty/ip-vyzyvnye-paneli/ip-vyzyvnye-paneli-klassa-standart/akuvox-e12w) | fw: 12.30.2.102
 
 ---
 ### Intersvyaz
 multisubscriber: 
-* [ISCom X1 (Sokol rev.2)](https://domofon-sokol.ru/)
+* [ISCom X1 (Sokol rev.2)](https://domofon-sokol.ru/) | fw: 2.2.5.9.0.1
 
 ---
 more soon  ...
