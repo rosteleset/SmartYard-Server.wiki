@@ -2,7 +2,7 @@ List of compatible devices
 ### Beward
 
 **Note:**
-The manufacturer constantly releases models with new names, but their functionality and API remain unchanged. In fact, our solution works with any panels from the DKS and DS series, you only need to add the model to the app core.
+The manufacturer constantly releases models with new names, but their functionality and API remain unchanged. In fact, our solution works with any DKS and DS series panels, you only need to add the model to the application core (usually with minimal changes).
 
 Multisubscriber:  
 * DKS15102
