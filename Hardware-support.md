@@ -4,23 +4,21 @@ List of compatible devices
 **Note:**
 The manufacturer constantly releases models with new names, but their functionality and API remain unchanged. In fact, our solution works with any panels from the DKS and DS series, you only need to add the model to the app core.
 
-multisubscriber:  
-* dks15102
-* dks15103
-* dks15103_52701
-* dks15104
-* dks15105
-* dks15122
-* dks15122_52683
-* dks15134
-* dks15374
-* dks850230
-* dks977957
-* dks977969
+Multisubscriber:  
+* DKS15102
+* DKS15103
+* DKS15104
+* DKS15105
+* DKS15122
+* DKS15134
+* DKS15374
+* DKS20210 / DKS966972 (Bi-Scan)
+* DKS850230
+* DKS977957
+* DKS977969
 
-single subscriber:
-* ds06ap
-* ds06m
+Single subscriber:
+* DS06
 
 [detail list](https://github.com/rosteleset/SmartYard-Server/tree/main/server/hw/domophones/beward)
 
@@ -43,6 +41,3 @@ single subscriber:
 ### Intersvyaz
 multisubscriber: 
 * [ISCom X1 (Sokol rev.2)](https://domofon-sokol.ru/) | fw: 2.2.5.9.0.1
-
----
-more soon  ...
