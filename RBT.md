@@ -8,6 +8,8 @@ http_server_screenshot_url=http://192.168.0.2:9051/static/screenshots/
 ;Частичный URL для скриншотов событий (вызов API метода bestQuality) со слэшем на конце
 http_server_events_url=http://192.168.0.2:9051/static/events/
 ```
+Restart FRS.
+
 In RBT server configuration file (config.json) inside "frs" section replace 127.0.0.1 with 192.168.0.2
 
 In nginx configuration file add permission for FRS to access internal.php like this:
@@ -21,3 +23,4 @@ location = /internal.php {
                 fastcgi_pass unix:/var/run/php/php-fpm.sock;
         }
 ```
+Reload nginx config.
