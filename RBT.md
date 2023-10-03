@@ -1,6 +1,6 @@
 Q: What to do if FRS and RBT are located on different servers?
 
-A: Suppose RBT can reach FRS at **192.168.0.2** host. In this case you have to replace **localhost** with **192.168.0.2** in the FRS configuration file located in the /opt/frs directory:
+A: Suppose RBT has internal **192.168.0.1** host and can reach FRS at **192.168.0.2** host. In this case you have to replace **localhost** with **192.168.0.2** in the FRS configuration file located in the /opt/frs directory:
 ```
 ;Частичный URL для скриншотов со слэшем на конце
 http_server_screenshot_url=http://192.168.0.2:9051/static/screenshots/
@@ -10,12 +10,15 @@ http_server_events_url=http://192.168.0.2:9051/static/events/
 ```
 Restart FRS.
 
-In RBT server configuration file (config.json) inside "frs" section replace 127.0.0.1 with 192.168.0.2
+In RBT server configuration file (config.json):
+* inside "api"->"internal" replace 127.0.0.1 with **192.168.0.1**
+* inside "frs" section replace 127.0.0.1 with **192.168.0.2**
 
-In nginx configuration file add permission for FRS to access internal.php like this:
+In nginx configuration file add permission for FRS and RBT's internal address to access internal.php like this:
 ```
 location = /internal.php {
                 allow 127.0.0.1;
+                allow 192.168.0.1;
                 allow 192.168.0.2;
                 deny all;
                 root /opt/rbt/server;
