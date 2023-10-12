@@ -40,4 +40,4 @@ Single subscriber:
 ---
 ### Intersvyaz
 Multisubscriber: 
-* [ISCom X1 (Sokol rev.2)](https://domofon-sokol.ru/) | fw: 2.2.5.10.5
+* [ISCom X1 (Sokol rev.2)](https://doc.is74.ru/books/umnyi-domofon-sokol-rev-2) | fw: 2.2.5.10.5
