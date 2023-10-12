@@ -20,8 +20,6 @@ Multisubscriber:
 Single subscriber:
 * DS06*
 
-[detail list](https://github.com/rosteleset/SmartYard-Server/tree/main/server/hw/domophones/beward)
-
 ---
 ### Qtech 
 Multisubscriber:  
