@@ -30,7 +30,7 @@ Multisubscriber:
 ---
 ### Rubetek
 Multisubscriber:
-* ⚠️ [RV-3434](https://rubetek.com/catalog/engineering/cob/mnogoabonentskaya-vyzyvnaya-panel-rv-3434/) (Partially integrated, we are waiting for improvements from the manufacturer) | fw: 2023.07.110549004
+* ⚠️ [RV-3434](https://support.rubetek.com/ru/access-control-system/docs/RV-3434/) (Partially integrated, we are waiting for improvements from the manufacturer) | fw: 2023.07.110549004
 
 ---
 ### Akuvox
