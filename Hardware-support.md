@@ -23,7 +23,7 @@ Single subscriber:
 ---
 ### Qtech 
 Multisubscriber:  
-* [QDB-27C-H](https://www.qtech.ru/catalog/ip_doorphone/intercom_panels/qdb_27c_h) | fw: 227.221.3.76
+* [QDB-27C-H](https://www.qtech.ru/catalog/ip_doorphone/intercom_panels/qdb_27c_h) | fw: 227.221.3.85
 
 ---
 ### Rubetek
