@@ -1,1 +1,1 @@
-https://youtu.be/oFGDIGYakh8
+<iframe width="1140" height="600" src="https://www.youtube.com/embed/oFGDIGYakh8" title="Теледом - OpenSource система домофонии и видеонаблюдения для ЖК и операторов связи с Asterisk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
