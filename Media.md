@@ -1,1 +1,2 @@
-<iframe width="1140" height="600" src="https://www.youtube.com/embed/oFGDIGYakh8" title="Теледом - OpenSource система домофонии и видеонаблюдения для ЖК и операторов связи с Asterisk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+[![image](https://github.com/rosteleset/SmartYard-Server/assets/11029191/6845541b-b5d4-40b2-b9f4-062eb156afe8)](https://www.youtube.com/embed/oFGDIGYakh8)
