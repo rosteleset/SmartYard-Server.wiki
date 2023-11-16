@@ -9,3 +9,6 @@
 (https://www.youtube.com/watch?v=spF8RC0_ePk)
 
 [123123](https://)
+
+![image](https://github.com/rosteleset/SmartYard-Server/assets/11029191/a17e8719-77ed-44db-a56b-b46db4534ed2)
+
