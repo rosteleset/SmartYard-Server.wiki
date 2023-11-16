@@ -3,5 +3,5 @@
 
 [![image](https://github.com/rosteleset/SmartYard-Server/assets/19655049/c1eaf825-e27f-4b4e-b54a-af595b462e2b)](https://www.youtube.com/embed/WntTwCKgufE)
 
-[![image](https://github.com/rosteleset/SmartYard-Server/assets/11029191/a17e8719-77ed-44db-a56b-b46db4534ed2)](https://www.youtube.com/watch?v=spF8RC0_ePk)
+[![image](https://github.com/rosteleset/SmartYard-Server/assets/11029191/a17e8719-77ed-44db-a56b-b46db4534ed2)](https://www.youtube.com/embed/spF8RC0_ePk)
 
