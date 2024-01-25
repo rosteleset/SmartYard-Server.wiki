@@ -27,3 +27,9 @@ location = /internal.php {
         }
 ```
 Reload nginx config.
+
+***
+
+# Add new IP camera
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/807d675a-41d0-4c1b-9ed6-857edbd9a96b)
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/dc0958da-b16e-4be9-b2e8-d49694dbe6ca)
