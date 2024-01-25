@@ -31,9 +31,13 @@ Reload nginx config.
 ***
 
 # Add new IP camera
+**Main tab**  
+> 
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/807d675a-41d0-4c1b-9ed6-857edbd9a96b)
+
+**Secondary tab**   
+> Geo coordinates: Latitude,longitude for positioning on the map  
+> Common:  enable camera in "City Cameras" on mobile app
+
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/dc0958da-b16e-4be9-b2e8-d49694dbe6ca)
 
-Secondary tab, 
-Geo coordinates: Latitude,longitude for positioning on the map
-Common:  enable camera in "City Cameras"
