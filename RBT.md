@@ -56,13 +56,13 @@ server/config/config.json
     },
 ```
 **Show "City Cameras" in mobile app**  
-![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/534a4da1-b504-44ec-8285-4e295c508d9c)
+![299607277-534a4da1-b504-44ec-8285-4e295c508d9c](https://github.com/rosteleset/SmartYard-Server/assets/1862687/31fe804d-e8d4-497a-81b6-cbb4df803b4c)
 
 **List of cameras on map**  
-![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/6c2551a3-c0fe-48e9-8f06-b1c0238b2f92)
+![299607792-6c2551a3-c0fe-48e9-8f06-b1c0238b2f92](https://github.com/rosteleset/SmartYard-Server/assets/1862687/2ca12fa1-8452-4617-bf40-e8d15409ce71)
 
 **Live camera view with the ability to request recording**  
-![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/535b5782-92c2-4f34-bd5b-568baa0eb9fb)
+![299607844-535b5782-92c2-4f34-bd5b-568baa0eb9fb](https://github.com/rosteleset/SmartYard-Server/assets/1862687/b8dfc4a0-1c0b-4028-8d3f-92199bfc83cc)
 
 # Intercoms
 ## Add intercom
