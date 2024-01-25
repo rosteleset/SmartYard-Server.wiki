@@ -41,3 +41,5 @@ Reload nginx config.
 
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/dc0958da-b16e-4be9-b2e8-d49694dbe6ca)
 
+
+## Enable City Cameras
