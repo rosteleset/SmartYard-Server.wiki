@@ -64,5 +64,6 @@ server/config/config.json
 **Live camera view with the ability to request recording**  
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/535b5782-92c2-4f34-bd5b-568baa0eb9fb)
 
-
+# Intercoms
+## Add intercom
 
