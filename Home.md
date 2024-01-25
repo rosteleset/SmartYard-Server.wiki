@@ -6,6 +6,8 @@ SmartYard-Server is a completely stand-alone server application for launching in
 # Features
 
 # System requirements
+## System
+Ubuntu jammy server (22.04) in VM or bare server (minimalized version)
 
 #### Network  
 Direct connection of RBT services with hardware devices (IP camera, intercom) is assumed without using NAT
