@@ -48,4 +48,4 @@ Akuvox
 
 Beward 
 * [SM700](https://www.beward.ru/katalog/ip-videodomofony/ustrojstva/sm700/) 
-* SM700W
+* [SM700W](https://www.beward.ru/katalog/ip-videodomofony/ustrojstva/sm700w/)
