@@ -41,7 +41,12 @@ Single subscriber:
 Multisubscriber: 
 * [ISCom X1 (Sokol rev.2)](https://doc.is74.ru/books/umnyi-domofon-sokol-rev-2) | fw: 2.2.5.10.5
 
-# Client intercon
+---
+### Sputnik
+Multisubscriber:
+* [Cloud](https://sputnik.systems/)
+
+# Client intercom
 Akuvox 
 * C313s
 * C315S
