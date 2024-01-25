@@ -53,9 +53,13 @@ server/config/config.json
         ---
     },
 ```
-Show "City Cameras" in mobile app:  
+**Show "City Cameras" in mobile app**  
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/534a4da1-b504-44ec-8285-4e295c508d9c)
+
+**List of cameras on map**  
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/6c2551a3-c0fe-48e9-8f06-b1c0238b2f92)
+
+**Live camera view with the ability to request recording**  
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/535b5782-92c2-4f34-bd5b-568baa0eb9fb)
 
 
