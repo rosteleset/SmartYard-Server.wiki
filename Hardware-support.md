@@ -34,7 +34,7 @@ Multisubscriber:
 ---
 ### Akuvox
 Single subscriber: 
-* [E12*](https://akuvox-rus.ru/produkty/ip-vyzyvnye-paneli/ip-vyzyvnye-paneli-klassa-standart/akuvox-e12w) | fw: 12.30.2.102(v1.0), 312.30.10.9(v2.0)
+* [E12S / E12W](https://akuvox-rus.ru/produkty/ip-vyzyvnye-paneli/ip-vyzyvnye-paneli-klassa-standart/akuvox-e12w) | fw: 12.30.2.102(v1.0), 312.30.10.9(v2.0)
 
 ---
 ### Intersvyaz
