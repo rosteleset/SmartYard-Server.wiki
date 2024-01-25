@@ -47,5 +47,5 @@ Akuvox
 * C315S
 
 Beward 
-* SM700 
+* [SM700](https://www.beward.ru/katalog/ip-videodomofony/ustrojstva/sm700/) 
 * SM700W
