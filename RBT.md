@@ -1,3 +1,4 @@
+# FRS
 Q: What to do if FRS and RBT are located on different servers?
 
 A: Suppose RBT has internal **192.168.0.1** host and can reach FRS at **192.168.0.2** host. In this case you have to replace **localhost** with **192.168.0.2** in the FRS configuration file located in the /opt/frs directory:
