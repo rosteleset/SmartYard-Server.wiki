@@ -44,7 +44,7 @@ Multisubscriber:
 ---
 ### Sputnik
 Multisubscriber:
-* [Cloud](https://sputnik.systems/)
+* [Cloud](https://sputnik.systems/). Interaction through [Asgard API](https://sputnik-systems.github.io/asgard-doc/overview/introduction)
 
 # Client intercom
 Akuvox 
