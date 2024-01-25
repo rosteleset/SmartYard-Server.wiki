@@ -31,7 +31,8 @@ Reload nginx config.
 
 ***
 
-# Add new IP camera
+# IP cameras
+## Add new IP camera
 **Main tab**  
 > 
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/807d675a-41d0-4c1b-9ed6-857edbd9a96b)
