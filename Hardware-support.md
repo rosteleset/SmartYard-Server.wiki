@@ -42,3 +42,10 @@ Multisubscriber:
 * [ISCom X1 (Sokol rev.2)](https://doc.is74.ru/books/umnyi-domofon-sokol-rev-2) | fw: 2.2.5.10.5
 
 # Client intercon
+Akuvox 
+* c313s
+* C315S
+
+Beward 
+* SM700 
+* SM700W
