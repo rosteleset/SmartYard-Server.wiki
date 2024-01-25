@@ -42,4 +42,21 @@ Reload nginx config.
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/dc0958da-b16e-4be9-b2e8-d49694dbe6ca)
 
 
-## Enable City Cameras
+## Enable "City Cameras"
+Edit server config:
+server/config/config.json
+
+```
+ "mobile": {
+        --- 
+        "city_cams": true,
+        ---
+    },
+```
+Show "City Cameras" in mobile app:  
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/534a4da1-b504-44ec-8285-4e295c508d9c)
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/6c2551a3-c0fe-48e9-8f06-b1c0238b2f92)
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/535b5782-92c2-4f34-bd5b-568baa0eb9fb)
+
+
+
