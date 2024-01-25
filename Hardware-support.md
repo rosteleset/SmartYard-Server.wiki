@@ -43,7 +43,7 @@ Multisubscriber:
 
 # Client intercon
 Akuvox 
-* c313s
+* C313s
 * C315S
 
 Beward 
