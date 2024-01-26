@@ -65,13 +65,18 @@ server/config/config.json
 ![299607844-535b5782-92c2-4f34-bd5b-568baa0eb9fb](https://github.com/rosteleset/SmartYard-Server/assets/1862687/b8dfc4a0-1c0b-4028-8d3f-92199bfc83cc)
 
 ## CCTV stub
-* Modify server config, add stub url from your media server
+* Modify server config /opt/rbt/server/config/config.json  
+add stub url from your media server
 ```
-"stub": {
+"dvr": {
+            "backend": "internal",
+            "servers": [...],
+            "stub": {
                 "payment_require_url": "https://video.server.hostname:8443/stub_payment_require",
                 "service_url": "https://video.server.hostname:8443/stub_service",
                 "fallback_url": "https://video.server.hostname:8443/fallback"
             }
+}
 ```
 - **flat is blocked - replace stream to stub "payment_require_url".**
 
