@@ -64,6 +64,29 @@ server/config/config.json
 **Live camera view with the ability to request recording**  
 ![299607844-535b5782-92c2-4f34-bd5b-568baa0eb9fb](https://github.com/rosteleset/SmartYard-Server/assets/1862687/b8dfc4a0-1c0b-4028-8d3f-92199bfc83cc)
 
+## DVR stub
+* Modify server config, add stub url from your media server
+```
+"stub": {
+                "payment_require_url": "https://video.server.hostname:8443/stub_payment_require",
+                "service_url": "https://video.server.hostname:8443/stub_service",
+                "fallback_url": "https://video.server.hostname:8443/fallback"
+            }
+```
+- **flat is blocked - replace stream to stub "payment_require_url".**
+
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/8fca137c-d940-4e7d-95df-918780a7ba70)
+
+- **IP camera is disabled in the admin panel - replace stream to stub "service_url"** 
+
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/fe647f1e-c998-4133-9559-f7cec0777934)
+
+- **DVR stream is specified incorrectly - replace stream to stub "fallback_url". User made a mistake when adding the url or this field is empty.**
+
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/2f240d7d-21fc-44f9-b493-fe10fa431c13)
+
+
+
 # Intercoms
 ## Add intercom
 
