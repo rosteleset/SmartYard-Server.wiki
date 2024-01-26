@@ -64,7 +64,7 @@ server/config/config.json
 **Live camera view with the ability to request recording**  
 ![299607844-535b5782-92c2-4f34-bd5b-568baa0eb9fb](https://github.com/rosteleset/SmartYard-Server/assets/1862687/b8dfc4a0-1c0b-4028-8d3f-92199bfc83cc)
 
-## DVR stub
+## CCTV stub
 * Modify server config, add stub url from your media server
 ```
 "stub": {
