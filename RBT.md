@@ -96,7 +96,7 @@ add stub url from your media server
 ## Add intercom
 
 
-# server config
-##DVR
+# Server config
+## DVR
 ### Flussonic example
 ### Forpost example
