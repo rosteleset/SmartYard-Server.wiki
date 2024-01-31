@@ -100,3 +100,30 @@ add stub url from your media server
 ## DVR
 ### Flussonic example
 ### Forpost example
+
+# Geocoder
+* Get API key from https://dadata.ru
+
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/5fd7d8c9-6054-416d-a020-f0e7aaffdb4c)
+
+
+* Edit server config:
+example
+
+```
+...
+        "geocoder": {
+            "backend": "dadata",
+            "token": "DADATA_API_KEY",
+            "locations": [
+                {"country_iso_code": "RU"},
+                {"country_iso_code": "BY"},
+                {"country_iso_code": "UZ"},
+                ...
+            ]
+        },
+...
+
+```
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/19899e78-6d8e-41b8-87bf-f659e2cb6210)
+
