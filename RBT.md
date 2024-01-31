@@ -108,7 +108,6 @@ add stub url from your media server
 
 
 * Edit server config:
-example
 
 ```
 ...
