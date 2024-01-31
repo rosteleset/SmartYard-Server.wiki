@@ -126,4 +126,50 @@ add stub url from your media server
 ```
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/c27acb5e-98bc-4ed8-9446-f4222ffe3fe8)
 
+# Server config
+# Client config
 
+```
+{
+    "defaultServer": "https://smart-yard-server.com/frontend",
+    "defaultLanguage": "ru",
+    "languages": {
+        "ru": "Русский",
+        "en": "English"
+    },
+    "modules": [
+        "asterisk",
+        "addresses",
+        "about"
+    ],
+    "asterisk": {
+        "ws": "wss://smart-yard-server.com/wss",
+        "ice": [
+            {
+                "urls": [ "stun:stun.l.google.com:19302" ]
+            }
+        ],
+        "sipDomain": "smart-yard-server.com:5066"
+    },
+    "map": {
+        "tile": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+        "crs": "EPSG3857",
+        "default": {
+            "lat": 51.505,
+            "lon": -0.09,
+            "zoom": 13
+        },
+        "min": 4,
+        "max": 18
+    },
+    "regExp": {
+        "phone": "^(7 \\(\\d{3}\\) \\d{3}-\\d{2}-\\d{2}|7\\d{10})$", // mobile phone regexp "7 (999) 123-45-67" or "79991234567"
+        "rfid": "^[0-9A-F]{14}$" // RFID serial number regexp "00000000ABCDEF"
+    },
+    "defaultRoute": "#about",
+    "logo": "rbt",
+    "phonePattern": "7 (###) ###-##-##",
+    "printServer": "https://smart-yard-server.com/print"
+}
+
+```
