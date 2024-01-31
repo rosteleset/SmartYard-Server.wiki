@@ -124,5 +124,6 @@ add stub url from your media server
 ...
 
 ```
-![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/19899e78-6d8e-41b8-87bf-f659e2cb6210)
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/c27acb5e-98bc-4ed8-9446-f4222ffe3fe8)
+
 
