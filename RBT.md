@@ -99,6 +99,66 @@ add stub url from your media server
 # Server config
 ## DVR
 ### Flussonic example
+```
+# Global settings:
+http 8080;
+https 8443;
+nvidia_monitor false;
+aliaser /etc/flussonic/alias.lua;
+edit_auth username example_pass;
+auth_backend rbt-auth {
+  allow token EexioRahKua9ohKeboox5Se4Beenieca;
+}
+
+# DVRs:
+dvr raid0 {
+  root /mnt/raid0;
+  raid 0;
+  limits 95% 3h;
+  metadata idx;
+  disk disk0;
+}
+
+# Stream templates:
+template t1 {
+  prefix rbt-demo;
+  on_play auth://rbt-auth;
+  meta comment "Example stream template, storage 3h and auth";
+  dvr /raid0 3h;
+}
+
+# Ingest streams:
+stream rbt-demo-000001 {
+  template t1;
+  disabled false;
+  input rtsp://admin:blabla@192.168.13.104/av0_0;
+  title "Beward test camera";
+  meta comment "Beward test camera";
+  source_timeout 42;
+}
+```
+server config 
+```
+...
+"dvr": {
+            "backend": "internal",
+            "servers": [
+                {
+                    "title": "First server",
+                    "type": "flussonic",
+                    "url": "https://dvr-fl-123.lanta.me:8443",
+                    "token": "EexioRahKua9ohKeboox5Se4Beenieca",
+                    "hlsMode": "mpegts"
+                }
+            ],
+            "stub": {
+                "payment_require_url": "https://dvr-fl-123.lanta.me:8443/stub_payment_require",
+                "service_url": "https://dvr-fl-123.lanta.me:8443/stub_service",
+                "fallback_url": "https://dvr-fl-123.lanta.me:8443/fail"
+            }
+        },
+...
+```
 ### Forpost example
 
 # Geocoder
