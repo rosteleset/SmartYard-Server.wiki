@@ -98,6 +98,27 @@ add stub url from your media server
 
 # Server config
 ## DVR
+...
+"dvr": {
+            "backend": "internal",
+            "servers": [
+                {
+                    "title": "First server",
+                    "type": "flussonic",
+                    "url": "https://video.server.hostname:8443",
+                    "token": "EexioRahKua9ohKeboox5Se4Beenieca",
+                    "hlsMode": "mpegts"
+                }
+            ],
+            "stub": {
+                "payment_require_url": "https://video.server.hostname:8443/stub_payment_require",
+                "service_url": "https://video.server.hostname:8443/stub_service",
+                "fallback_url": "https://video.server.hostname:8443/fail"
+            }
+        },
+...
+```
+
 ### Flussonic example
 ```
 # Global settings:
@@ -138,26 +159,6 @@ stream rbt-demo-000001 {
 }
 ```
 server config 
-```
-...
-"dvr": {
-            "backend": "internal",
-            "servers": [
-                {
-                    "title": "First server",
-                    "type": "flussonic",
-                    "url": "https://video.server.hostname:8443",
-                    "token": "EexioRahKua9ohKeboox5Se4Beenieca",
-                    "hlsMode": "mpegts"
-                }
-            ],
-            "stub": {
-                "payment_require_url": "https://video.server.hostname:8443/stub_payment_require",
-                "service_url": "https://video.server.hostname:8443/stub_service",
-                "fallback_url": "https://video.server.hostname:8443/fail"
-            }
-        },
-...
 ```
 ### Forpost example
 
