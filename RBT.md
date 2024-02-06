@@ -146,15 +146,15 @@ server config
                 {
                     "title": "First server",
                     "type": "flussonic",
-                    "url": "https://dvr-fl-123.lanta.me:8443",
+                    "url": "https://video.server.hostname:8443",
                     "token": "EexioRahKua9ohKeboox5Se4Beenieca",
                     "hlsMode": "mpegts"
                 }
             ],
             "stub": {
-                "payment_require_url": "https://dvr-fl-123.lanta.me:8443/stub_payment_require",
-                "service_url": "https://dvr-fl-123.lanta.me:8443/stub_service",
-                "fallback_url": "https://dvr-fl-123.lanta.me:8443/fail"
+                "payment_require_url": "https://video.server.hostname:8443/stub_payment_require",
+                "service_url": "https://video.server.hostname:8443/stub_service",
+                "fallback_url": "https://video.server.hostname:8443/fail"
             }
         },
 ...
