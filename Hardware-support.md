@@ -3,23 +3,13 @@ List of compatible devices
 ### Beward
 
 **Note:**
-The manufacturer constantly releases models with new names, but their functionality and API remain unchanged. In fact, our solution works with any DKS and DS series panels, you only need to add the model to the application core (usually with minimal changes).
+The manufacturer constantly releases models with new names, but their functionality and API remain unchanged for the most part. In fact, our solution works with any DKS and DS series panels.
 
 Multisubscriber:  
-* DKS15102
-* DKS15103
-* DKS15104
-* DKS15105
-* DKS15122
-* DKS15134
-* DKS15374
-* DKS20210 / DKS966972 (Bi-Scan)
-* DKS850230
-* DKS977957
-* DKS977969
+* DKS
 
 Single subscriber:
-* DS06*
+* DS06
 
 ---
 ### Qtech 
