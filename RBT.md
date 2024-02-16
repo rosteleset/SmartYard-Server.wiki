@@ -188,6 +188,7 @@ stream rbt-demo-000001 {
 
 # Server config
 # Client config
+Example clent config
 
 ```
 {
@@ -223,7 +224,7 @@ stream rbt-demo-000001 {
         "max": 18
     },
     "regExp": {
-        "phone": "^(7 \\(\\d{3}\\) \\d{3}-\\d{2}-\\d{2}|7\\d{10})$", // mobile phone regexp "7 (999) 123-45-67" or "79991234567"
+        "phone": "^(7 \\(\\d{3}\\) \\d{3}-\\d{2}-\\d{2}|7\\d{10})$",
         "rfid": "^[0-9A-F]{14}$" // RFID serial number regexp "00000000ABCDEF"
     },
     "defaultRoute": "#about",
@@ -233,4 +234,3 @@ stream rbt-demo-000001 {
 }
 
 ```
-#Client config
