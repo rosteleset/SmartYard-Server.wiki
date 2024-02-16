@@ -233,3 +233,4 @@ stream rbt-demo-000001 {
 }
 
 ```
+#Client config
