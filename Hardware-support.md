@@ -19,7 +19,9 @@ Multisubscriber:
 ---
 ### Rubetek
 Multisubscriber:
-* ⚠️ [RV-3434](https://support.rubetek.com/ru/access-control-system/docs/RV-3434/) (Partially integrated, we are waiting for improvements from the manufacturer) | fw: 2023.07.110549004
+* [RV-3434](https://support.rubetek.com/ru/access-control-system/docs/RV-3434/) | fw: 2023.07.110549004
+
+⚠️ Partially integrated, still in work
 
 ---
 ### Akuvox
@@ -35,6 +37,8 @@ Multisubscriber:
 ### Sputnik
 Multisubscriber:
 * [Cloud](https://sputnik.systems/). Interaction through [Asgard API](https://sputnik-systems.github.io/asgard-doc/overview/introduction)
+
+⚠️ Without motion detection and [FRS](https://github.com/rosteleset/frs)
 
 # Client intercom
 Akuvox 
