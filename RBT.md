@@ -186,6 +186,140 @@ stream rbt-demo-000001 {
 ```
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/c27acb5e-98bc-4ed8-9446-f4222ffe3fe8)
 
+# Support for Issues from Mobile App
+This section describes what minimal changes need to be made to the server and client configuration in order for issues to work through the mobile application.
+## Server Config
+In **mobile** section add:
+```json
+  "issues_version": "2"
+```
+In **backends** section add configuration parameters, replacing where required with your values (i.e **mqtt**, **tt_url** and later **tt_token**):
+```json
+        "tt": {
+            "backend": "mongo"
+        },
+
+        "tt_journal": {
+            "backend": "clickhouse"
+        },
+
+        "files": {
+            "backend": "mongo"
+        },
+
+        "cs": {
+            "backend": "internal"
+        },
+
+        "mqtt": {
+            "backend": "internal",
+            "agent": "http://127.0.0.1:8082/broadcast",
+            "ws": "wss://YOUR-RBT-SERVER/mqtt",
+            "mqtt": "mqtt://127.0.0.1:1883",
+            "username": "rbt",
+            "password": "YOUR-MQTT-PASSWORD"
+        }
+
+        "groups": {
+            "backend": "internal"
+        },
+
+        "issue_adapter": {
+            "backend": "teledom",
+            "tt_url": "https://example.com/frontend/tt",
+            "tt_token": "<!-- your app_user token --!>",
+            "anti_spam_interval": 86400,
+
+            "requestCallback" : {
+                "project": "APP",
+                "workflow": "Mobile",
+                "subject": "Запрос обратного звонка",
+                "catalog": "Обратный звонок",
+                "assigned": "callcenter"
+            },
+            "requestFragment" : {
+                "project": "APP",
+                "workflow": "Mobile",
+                "subject": "Запрос видео фрагмента",
+                "catalog": "Видео фрагмент",
+                "assigned": "cctv-managers"
+            },
+            "removeAddress" : {
+                "project": "APP",
+                "workflow": "Mobile",
+                "subject": "Удаление адреса из приложения",
+                "catalog": "Работа с адресами",
+                "assigned": "callcenter"
+            },
+            "connectServicesNoCommon" : {
+                "project": "APP",
+                "workflow": "Mobile",
+                "subject": "Подключение услуг (нет общедомовых)",
+                "catalog": "Услуги",
+                "assigned": "callcenter"
+            },
+            "connectServicesHasCommon" : {
+                "project": "APP",
+                "workflow": "Mobile",
+                "subject": "Подключение услуг (есть общедомовые)",
+                "catalog": "Услуги",
+                "assigned": "callcenter"
+            },
+            "connectServicesNoNetwork" : {
+                "project": "APP",
+                "workflow": "Mobile",
+                "subject": "Подключение услуг (нет присутствия)",
+                "catalog": "Услуги",
+                "assigned": "callcenter"
+            },
+            "requestQRCodeOffice" : {
+                "project": "APP",
+                "workflow": "Mobile",
+                "subject": "QR-код",
+                "catalog": "Услуги",
+                "assigned": "office",
+                "_cf_qr_delivery": "Самовывоз"
+            },
+            "requestQRCodeCourier" : {
+                "project": "APP",
+                "workflow": "Mobile",
+                "subject": "QR-код",
+                "catalog": "Услуги",
+                "assigned": "office",
+                "_cf_qr_delivery": "Курьер"
+            },
+            "requestCredentials" : {
+                "project": "APP",
+                "workflow": "Mobile",
+                "subject": "Напоминание логина/пароля",
+                "catalog": "Договор",
+                "assigned": "callcenter"
+            }
+        },
+```
+## Client Config
+In client config these modules should be included:
+```json
+"modules": [
+        "mqtt",
+        "tt",
+        "cs",
+        "map",
+        "users",
+        "groups",
+        "permissions",
+        "about",
+        "geocoder",
+        "addresses"
+    ],
+```
+## Other steps
+In command line run:
+```bash
+php /opt/rbt/server/cli.php --init-tt-mobile-template
+```
+In the web interface of RBT find persistent token of the **app_user** and set it's value as **tt_token** parameter in server config.
+
 # Server config
 # Client config
 Example clent config
