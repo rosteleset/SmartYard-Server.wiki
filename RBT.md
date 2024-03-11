@@ -67,7 +67,7 @@ server/config/config.json
 ## CCTV stub
 * Modify server config /opt/rbt/server/config/config.json  
 add stub url from your media server
-```
+```json
 "dvr": {
             "backend": "internal",
             "servers": [...],
