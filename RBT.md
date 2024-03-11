@@ -48,7 +48,7 @@ Reload nginx config.
 Edit server config:
 server/config/config.json
 
-```
+```json
  "mobile": {
         --- 
         "city_cams": true,
