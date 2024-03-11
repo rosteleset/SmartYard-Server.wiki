@@ -324,7 +324,7 @@ In the web interface of RBT find persistent token of the **app_user** and set it
 # Client config
 Example clent config
 
-```
+```json
 {
     "defaultServer": "https://smart-yard-server.com/frontend",
     "defaultLanguage": "ru",
