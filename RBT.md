@@ -169,7 +169,7 @@ stream rbt-demo-000001 {
 
 * Edit server config:
 
-```
+```json
 ...
         "geocoder": {
             "backend": "dadata",
