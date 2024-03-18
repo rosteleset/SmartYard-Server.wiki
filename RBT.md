@@ -125,7 +125,6 @@ add stub url from your media server
 http 8080;
 https 8443;
 nvidia_monitor false;
-aliaser /etc/flussonic/alias.lua;
 edit_auth username example_pass;
 auth_backend rbt-auth {
   allow token EexioRahKua9ohKeboox5Se4Beenieca;
