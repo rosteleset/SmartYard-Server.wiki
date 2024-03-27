@@ -369,3 +369,33 @@ Example clent config
 }
 
 ```
+## Get started  
+1. Create intercom  
+2. Create camera  
+3. Add address   
+
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/761d22a2-16b3-4191-93fb-403689697ead)
+
+4. Make entrances 
+use previously created entities (intercom and camera)   
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/8c20a552-ce0f-44b3-8cff-e50d17b3079f)
+
+5. Add flats   
+set entrances for this flat  
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/8fd4d2c6-a630-4f47-b30d-c624b3cd11fc)
+
+6. Add mobile subscribers for flat   
+
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/2a222f14-4f12-4f52-9baf-92382f6790c5)
+
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/57c159f8-1b81-4b71-90e6-dc737615498d)
+
+
+7. Add RFID keys   
+
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/11983c3c-e66c-4b8f-b634-acbcf5cd6fa6)
+
+
+
+
+
