@@ -160,7 +160,7 @@ stream rbt-demo-000001 {
 ```
 ### Forpost example
 
-# Geocoder
+## Geocoder
 * Get API key from https://dadata.ru
 
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/5fd7d8c9-6054-416d-a020-f0e7aaffdb4c)
