@@ -176,7 +176,7 @@ stream rbt-demo-000001 {
             "locations": [
                 {"country_iso_code": "RU"},
                 {"country_iso_code": "BY"},
-                {"country_iso_code": "UZ"},
+                {"country_iso_code": "UZ"}
                 ...
             ]
         },
