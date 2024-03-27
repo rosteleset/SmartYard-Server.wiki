@@ -94,6 +94,8 @@ add stub url from your media server
 
 # Intercoms
 ## Add intercom
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/b082b825-45ee-4fc0-bfbd-99088eaf1b7f)
+
 
 
 # Server config
