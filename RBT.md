@@ -370,8 +370,8 @@ Example clent config
 
 ```
 # Get started  
-1. Create intercom  
-2. Create camera  
+1. Create intercom https://github.com/rosteleset/SmartYard-Server/wiki/RBT#add-new-ip-camera
+2. [Create IP camera](https://github.com/rosteleset/SmartYard-Server/wiki/RBT#add-new-ip-camera)
 3. Add address   
 
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/761d22a2-16b3-4191-93fb-403689697ead)
