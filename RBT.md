@@ -369,7 +369,7 @@ Example clent config
 }
 
 ```
-## Get started  
+# Get started  
 1. Create intercom  
 2. Create camera  
 3. Add address   
