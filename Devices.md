@@ -21,7 +21,7 @@ If you need to reconfigure a device that has already been added, you need to res
 
 ### Regular configuring
 These settings are constantly synchronized with the database:
-* For intercoms:
+* For outdoor intercoms:
     * DTMF code for main lock (intercom settings -> DTMF Door Opening Code).
     * Event server (server _config.json_, `syslog_servers` section).
     * Intercom SIP account (server _config.json_, `backends -> sip` section and intercom settings -> Server).
