@@ -1,3 +1,10 @@
+# Smart configurator
+Our solution automatically configures supported devices. It has two main stages - the initial configuring and the usual configuring.
+
+### Initial configuring
+This stage triggers when you add a new device, or set up the device again, after reset to the factory settings.
+
+
 # List of compatible devices
 ## Outdoor intercom
 ### Beward
