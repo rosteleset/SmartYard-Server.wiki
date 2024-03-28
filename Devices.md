@@ -1,5 +1,5 @@
 # Smart configurator
-Our solution automatically configures supported devices. It has two main stages - the initial configuring and the usual configuring.
+Our solution automatically configures supported devices. It has two main stages - the initial configuring and the regular configuring.
 
 ### Initial configuring
 This stage automatically triggers when you add a new device. At this point, the device **should have a default password** so that the configurator has access to this device.
@@ -18,6 +18,27 @@ So you can change some of these settings **at your own risk** and they will not 
 
 > 💡\
 If you need to reconfigure a device that has already been added, you need to reset it to factory settings and then bring up initial setup from the entrance menu or set the "Initial setup" panel settings to "Yes" and apply the settings.
+
+### Regular configuring
+These settings are constantly synchronized with the database:
+* For intercoms:
+    * DTMF code for main lock (intercom settings -> DTMF Door Opening Code).
+    * Event server (server _config.json_, `syslog_servers` section).
+    * Intercom SIP account (server _config.json_, `backends -> sip` section and intercom settings -> Server).
+    * Are the locks closed (intercom settings -> Locks Are Open).
+    * Flats (flat settings and binding to entrances).
+    * RFID key cards (superkeys, subscriber keys, flat keys, entrance keys, house keys, company keys).
+    * Gate settings (for shared entrances).
+    * Global CMS levels (entrance settings -> Levels).
+    * CMS model (entrance settings -> CMS).
+    * CMS matrix (CMS settings).
+    * NTP (server _config.json_, `ntp_servers` section and timezone from city to region or server timezone if not selected).
+    * Ticker text (entrance settings -> Caller ID).
+* For cameras:
+    * Event server (server _config.json_, `syslog_servers` section).
+    * Motion detection settings (camera settings -> Secondary -> Detection Area).
+    * NTP (server _config.json_, `ntp_servers` section and camera settings -> Secondary -> Timezone or server timezone if not selected).
+    * OSD text (camera settings -> Primary -> Name).
 
 # List of compatible devices
 ## Outdoor intercom
