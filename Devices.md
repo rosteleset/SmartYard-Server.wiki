@@ -40,6 +40,9 @@ These settings are constantly synchronized with the database:
     * NTP (server _config.json_, `ntp_servers` section and camera settings -> Secondary -> Timezone or server timezone if not selected).
     * OSD text (camera settings -> Primary -> Name).
 
+> ⚠️\
+We currently do not have a mechanism to track changes to the server config file, so if you make changes to the server config.json file, you will have to run the configurator manually.
+
 # List of compatible devices
 ## Outdoor intercom
 ### Beward
