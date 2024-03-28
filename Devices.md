@@ -1,5 +1,5 @@
-# Outdoor intercom
-List of compatible devices
+# List of compatible devices
+## Outdoor intercom
 ### Beward
 
 **Note:**
@@ -40,7 +40,7 @@ Multisubscriber:
 
 ⚠️ Without motion detection and [FRS](https://github.com/rosteleset/frs)
 
-# Client intercom
+## Client intercom
 Akuvox 
 * C313s
 * C315S
