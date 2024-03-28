@@ -20,7 +20,7 @@ So you can change some of these settings **at your own risk** and they will not 
 If you need to reconfigure a device that has already been added, you need to reset it to factory settings and then bring up initial setup from the entrance menu or set the "Initial setup" panel settings to "Yes" and apply the settings.
 
 ### Regular configuring
-These settings are constantly synchronized with the database:
+These settings come from the database and server configuration file:
 * For outdoor intercoms:
     * DTMF code for main lock (intercom settings -> DTMF Door Opening Code).
     * Event server (server _config.json_, `syslog_servers` section).
@@ -39,6 +39,13 @@ These settings are constantly synchronized with the database:
     * Motion detection settings (camera settings -> Secondary -> Detection Area).
     * NTP (server _config.json_, `ntp_servers` section and camera settings -> Secondary -> Timezone or server timezone if not selected).
     * OSD text (camera settings -> Primary -> Name).
+
+Any changes in the settings of devices, entrances, apartments and RFID keys create tasks to reconfigure the necessary devices. These tasks are queued and start executing within a minute. The configurator will find the difference between the settings in the database and the settings in the device and reconfigure only the necessary parameters.
+
+To manually start the configurator, you can use this command:
+```bash
+php server/cli.php --autoconfigure-device=<domophone|camera> --id=<device ID> [--first-time]
+```
 
 > ⚠️\
 We currently don't have a mechanism to track changes to the server config file, so if you make changes to the server _config.json_ file, you will have to run the configurator manually or click "Configure intercom" in the entrance menu to which the intercom is linked.
