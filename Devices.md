@@ -2,8 +2,19 @@
 Our solution automatically configures supported devices. It has two main stages - the initial configuring and the usual configuring.
 
 ### Initial configuring
-This stage triggers when you add a new device, or set up the device again, after reset to the factory settings.
+This stage triggers when you add a new device, or set up the device again, after reset to the factory settings. At this point, the device **should have a default password** so that the configurator has access to this device.
 
+The following things setting up here:
+* The device password changes to the one indicated in the settings of the device in RBT.
+* Optimal settings for audio and video streams.
+* Concierge number (9999).
+* SOS number (112).
+* Call timeout (45 s).
+* Talk timeout (90 s).
+* Unlock time (5 sec).
+* Depending on the device, other settings occur, the regular change of which is not assumed.
+
+So you can change some of these settings at your own risk and they will not be affected until you reset the device.
 
 # List of compatible devices
 ## Outdoor intercom
