@@ -2,7 +2,7 @@
 Our solution automatically configures supported devices. It has two main stages - the initial configuring and the usual configuring.
 
 ### Initial configuring
-This stage triggers when you add a new device, or set up the device again, after reset to the factory settings. At this point, the device **should have a default password** so that the configurator has access to this device.
+This stage automatically triggers when you add a new device. At this point, the device **should have a default password** so that the configurator has access to this device.
 
 The following things setting up here:
 * The device password changes to the one indicated in the settings of the device in RBT.
@@ -14,7 +14,10 @@ The following things setting up here:
 * Unlock time (5 sec).
 * Depending on the device, other settings occur, the regular change of which is not assumed.
 
-So you can change some of these settings at your own risk and they will not be affected until you reset the device.
+So you can change some of these settings **at your own risk** and they will not be affected until you reset the device to factory settings.
+
+> 💡\
+If you need to reconfigure a device that has already been added, you need to reset it to factory settings and then bring up initial setup from the entrance menu or set the "Initial setup" panel settings to "Yes" and apply the settings.
 
 # List of compatible devices
 ## Outdoor intercom
