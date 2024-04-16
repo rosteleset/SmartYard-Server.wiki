@@ -54,48 +54,24 @@ We currently don't have a mechanism to track changes to the server config file, 
 As you can see, some device settings, such as picture settings, audio levels, audio samples, etc., are not tracked and not overwritten by RBT. You can change them as you wish.
 
 # List of compatible devices
-## Outdoor intercom
-### Beward
+## Outdoor intercoms
+### Multisubscriber
+| Vendor     | Model                                                                              | Recommended FW                                   | Note                                                                                                                                                                                          |
+|------------|------------------------------------------------------------------------------------|--------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Beward     | DKS                                                                                | Any stable                                       | The manufacturer constantly releases models with new names, but their functionality and API remain unchanged for the most part. In fact, our solution works with any DKS and DS series panels |
+| Qtech      | [QDB-27C-H](https://www.qtech.ru/catalog/ip_doorphone/intercom_panels/qdb_27c_h)   | 227.221.3.85                                     |                                                                                                                                                                                               |
+| Intersvyaz | [ISCOM X1 rev.2 (Sokol)](https://doc.is74.ru/books/umnyi-domofon-sokol-rev-2)      | 2.2.5.10.5<br>2.2.5.11.5 (Hisilicon camera only) |                                                                                                                                                                                               |
+|            | [ISCOM X1 rev.5 (Sokol Plus)](https://doc.is74.ru/books/umnyi-domofon-sokol-plius) | 2.5.0.4.3                                        |                                                                                                                                                                                               |
+| Sputnik    | [Cloud](https://sputnik.systems/)                                                  | -                                                | ⚠️ Without motion detection and [FRS](https://github.com/rosteleset/frs) ⚠️<br>Interaction via [Asgard API](https://sputnik-systems.github.io/asgard-doc/overview/introduction)                 |
+| Rubetek    | [RV-3434](https://support.rubetek.com/ru/access-control-system/docs/RV-3434/)      | 2023.12.127045169                                | ⚠️ Work in progress ⚠️                                                                                                                                                                          |
 
-**Note:**
-The manufacturer constantly releases models with new names, but their functionality and API remain unchanged for the most part. In fact, our solution works with any DKS and DS series panels.
+### Single subscriber
+| Vendor | Model                                                                                                           | Recommended FW                           | Note |
+|--------|-----------------------------------------------------------------------------------------------------------------|------------------------------------------|------|
+| Beward | DS                                                                                                              | Any stable                               |      |
+| Akuvox | [E12S / E12W](https://akuvox-rus.ru/produkty/ip-vyzyvnye-paneli/ip-vyzyvnye-paneli-klassa-standart/akuvox-e12w) | 12.30.2.102 (v1.0)<br>312.30.10.9 (v2.0) |      |
 
-Multisubscriber:  
-* DKS
-
-Single subscriber:
-* DS06
-
----
-### Qtech 
-Multisubscriber:  
-* [QDB-27C-H](https://www.qtech.ru/catalog/ip_doorphone/intercom_panels/qdb_27c_h) | fw: 227.221.3.85
-
----
-### Rubetek
-Multisubscriber:
-* [RV-3434](https://support.rubetek.com/ru/access-control-system/docs/RV-3434/) | fw: 2023.07.110549004
-
-⚠️ Partially integrated, still in work
-
----
-### Akuvox
-Single subscriber: 
-* [E12S / E12W](https://akuvox-rus.ru/produkty/ip-vyzyvnye-paneli/ip-vyzyvnye-paneli-klassa-standart/akuvox-e12w) | fw: 12.30.2.102(v1.0), 312.30.10.9(v2.0)
-
----
-### Intersvyaz
-Multisubscriber: 
-* [ISCom X1 (Sokol rev.2)](https://doc.is74.ru/books/umnyi-domofon-sokol-rev-2) | fw: 2.2.5.10.5, 2.2.5.11.5(Hisilicon camera only)
-
----
-### Sputnik
-Multisubscriber:
-* [Cloud](https://sputnik.systems/). Interaction through [Asgard API](https://sputnik-systems.github.io/asgard-doc/overview/introduction)
-
-⚠️ Without motion detection and [FRS](https://github.com/rosteleset/frs)
-
-## Client intercom
+## Client intercoms
 Akuvox 
 * C313s
 * C315S
