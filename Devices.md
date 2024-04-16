@@ -72,10 +72,7 @@ As you can see, some device settings, such as picture settings, audio levels, au
 | Akuvox | [E12S / E12W](https://akuvox-rus.ru/produkty/ip-vyzyvnye-paneli/ip-vyzyvnye-paneli-klassa-standart/akuvox-e12w) | 12.30.2.102 (v1.0)<br>312.30.10.9 (v2.0) |      |
 
 ## Client intercoms
-Akuvox 
-* C313s
-* C315S
-
-Beward 
-* [SM700](https://www.beward.ru/katalog/ip-videodomofony/ustrojstva/sm700/) 
-* [SM700W](https://www.beward.ru/katalog/ip-videodomofony/ustrojstva/sm700w/)
+| Vendor | Model                                                                                                                                                    |
+|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Akuvox | C313S<br>C315S                                                                                                                                           |
+| Beward | [SM700](https://www.beward.ru/katalog/ip-videodomofony/ustrojstva/sm700/)<br>[SM700W](https://www.beward.ru/katalog/ip-videodomofony/ustrojstva/sm700w/) |
