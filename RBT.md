@@ -146,7 +146,7 @@ template t1 {
   prefix rbt-demo;
   on_play auth://rbt-auth;
   meta comment "Example stream template, storage 3h and auth";
-  dvr /raid0 3h;
+  dvr @raid0 3h;
 }
 
 # Ingest streams:
