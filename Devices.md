@@ -14,7 +14,7 @@
 | Vendor | Model                                                                                                           | Recommended FW                           | Note |
 |--------|-----------------------------------------------------------------------------------------------------------------|------------------------------------------|------|
 | Beward | DS                                                                                                              | Any stable                               |      |
-| Akuvox | [E12S / E12W](https://akuvox-rus.ru/produkty/ip-vyzyvnye-paneli/ip-vyzyvnye-paneli-klassa-standart/akuvox-e12w) | 12.30.2.102 (v1.0)<br>312.30.10.9 (v2.0) |      |
+| Akuvox | [E12S / E12W](https://akuvox-rus.ru/produkty/ip-vyzyvnye-paneli/ip-vyzyvnye-paneli-klassa-standart/akuvox-e12w) | 12.30.2.102 (v1.0)<br>312.30.10.9 (v2.0) |The manufacturer constantly releases models with new names, but their functionality and API remain unchanged for the most part. However, each new model REQUIRES testing before use.      |
 
 ## Client intercoms
 | Vendor | Model                                                                                                                                                                                        |
