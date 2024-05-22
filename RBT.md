@@ -35,6 +35,12 @@ Reload nginx config.
 ## Add intercom
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/b082b825-45ee-4fc0-bfbd-99088eaf1b7f)
 
+#### Sputnik Cloud
+* URL - Cloud API URL (usually https://api.sputnik.systems/query/). At the end, you need to add the device serial number (motherboard ID).
+* Credentials - your JWT token.
+
+![sputnik_config](https://github.com/rosteleset/SmartYard-Server/assets/48365683/1df0f2c9-40e3-473b-81a0-d11de41591e3)
+
 # IP cameras
 ## Add new IP camera
 **Main tab**  
@@ -46,7 +52,6 @@ Reload nginx config.
 > Common:  enable camera in "City Cameras" on mobile app
 
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/dc0958da-b16e-4be9-b2e8-d49694dbe6ca)
-
 
 ## Enable "City Cameras"
 Edit server config:
