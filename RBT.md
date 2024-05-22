@@ -31,6 +31,10 @@ Reload nginx config.
 
 ***
 
+# Intercoms
+## Add intercom
+![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/b082b825-45ee-4fc0-bfbd-99088eaf1b7f)
+
 # IP cameras
 ## Add new IP camera
 **Main tab**  
@@ -89,14 +93,6 @@ add stub url from your media server
 - **DVR stream is specified incorrectly - replace stream to stub "fallback_url". User made a mistake when adding the url or this field is empty.**
 
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/2f240d7d-21fc-44f9-b493-fe10fa431c13)
-
-
-
-# Intercoms
-## Add intercom
-![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/b082b825-45ee-4fc0-bfbd-99088eaf1b7f)
-
-
 
 # Server config
 ## DVR
