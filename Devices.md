@@ -56,12 +56,12 @@ These settings come from the database and server configuration file:
     * Global CMS levels (entrance settings -> Levels).
     * CMS model (entrance settings -> CMS).
     * CMS matrix (CMS settings).
-    * NTP (server _config.json_, `ntp_servers` section and timezone from city to region or server timezone if not selected).
+    * NTP (server _config.json_, `ntp_servers` section and timezone from city to region or "Europe/Moscow" timezone if not selected).
     * Ticker text (entrance settings -> Caller ID).
 * For cameras:
     * Event server (server _config.json_, `syslog_servers` section).
     * Motion detection settings (camera settings -> Secondary -> Detection Area).
-    * NTP (server _config.json_, `ntp_servers` section and camera settings -> Secondary -> Timezone or server timezone if not selected).
+    * NTP (server _config.json_, `ntp_servers` section and camera settings -> Secondary -> Timezone or "Europe/Moscow" timezone if not selected).
     * OSD text (camera settings -> Primary -> Name).
 
 Any changes in the settings of devices, entrances, apartments and RFID keys create tasks to reconfigure the necessary devices. These tasks are queued and start executing within a minute. The configurator will find the difference between the settings in the database and the settings in the device and reconfigure only the necessary parameters.
