@@ -397,6 +397,51 @@ set entrances for this flat
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/11983c3c-e66c-4b8f-b634-acbcf5cd6fa6)
 
 
+## Chat
+Example for https://talk-me.ru   
+Edit server config:    
+server/config/config.json
+```
+"mobile": {
+        "web_server_base_path": "https://rbt-demo.lanta.me",
+        "payments": true,
+        "payments_url": "https://rbt-demo.lanta.me/example/domofon/index.html",
+        "city_cams": true,
+        "support_phone": "88002220374,
+        "chat": true,
+        "chat_url": "https://chat.integracio.ru/EXAMPLE_SECURE_TOKEN/rbt-demo.lanta.me/ru",
+        "phonePattern": "7 (###) ###-##-##",
+        "tt_project": "TDM",
+        "tt_workflow": "mobile",
+        "tt_user": "mobile",
+        "time_zone": "Europe/Moscow",
+        "guest_access": "turnOnOnly",
+        "issues_version": "2"
+    },
+```
 
+Example for talkMe https://talk-me.ru/
 
+Edit server config:  
+server/config/config.json
+```
+"mobile": {
+        "web_server_base_path": "https://rbt-demo.lanta.me",
+        "payments": true,
+        "payments_url": "https://rbt-demo.lanta.me/example/domofon/index.html",
+        "city_cams": true,
+        "support_phone": "88002220374,
+        "chat": true,
+        "talk_me_id": "EXAMPLE_TALKME_CHAT_ID",
+        "talk_me_domain": "rbt-demo.lanta.me",
+        "talk_me_token": "EXAMPLE_TALKME_TOKEN",
+        "phonePattern": "7 (###) ###-##-##",
+        "tt_project": "TDM",
+        "tt_workflow": "mobile",
+        "tt_user": "mobile",
+        "time_zone": "Europe/Moscow",
+        "guest_access": "turnOnOnly",
+        "issues_version": "2"
+    },
+```
 
