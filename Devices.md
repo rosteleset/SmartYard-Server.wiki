@@ -23,6 +23,10 @@
 | Beward | [SM700](https://www.beward.ru/katalog/ip-videodomofony/ustrojstva/sm700/)<br>[SM700W](https://www.beward.ru/katalog/ip-videodomofony/ustrojstva/sm700w/)                                     |
 
 # Smart configurator
+
+> ⚠️\
+If you manually change any settings on the device (especially the settings described below), this means that you fully understand what you are doing and understand that these settings can be overwritten by the autoconfigurator.
+
 Our solution automatically configures supported devices. It has two main stages - the initial configuring and the regular configuring.
 
 ### Initial configuring
