@@ -16,6 +16,11 @@
 | Beward | DS                                                                                                              | Any stable                               | The manufacturer constantly releases models with new names, but their functionality and API remain unchanged for the most part. However, each new model REQUIRES testing before use. |
 | Akuvox | [E12S / E12W](https://akuvox-rus.ru/produkty/ip-vyzyvnye-paneli/ip-vyzyvnye-paneli-klassa-standart/akuvox-e12w) | 12.30.2.102 (v1.0)<br>312.30.10.9 (v2.0) | We recommend using a v2.0 device: it has better sound and image and it is more stable  |
 
+## Controllers | relays | ACS
+| Vendor     | Model                                                                              | Recommended FW                                   | Note                                                                                                                                                                                          |
+|------------|------------------------------------------------------------------------------------|--------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Silines    | [RODOS-8](https://silines.ru/rodos-8)                                              | Any stable                                       | |
+
 ## Client intercoms
 | Vendor | Model                                                                                                                                                                                        |
 |--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
