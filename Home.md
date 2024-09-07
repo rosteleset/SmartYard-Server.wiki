@@ -19,3 +19,8 @@ Direct connection of RBT services with hardware devices (IP camera, intercom) is
 
 # [Media](https://github.com/rosteleset/SmartYard-Server/wiki/Media)
 Mediaresources (audio, video, presentations)
+
+### [SERVER API](https://rosteleset.github.io/SmartYard-Server/doc/api/)
+
+### [MOBILE API](https://rosteleset.github.io/SmartYard-Server/doc/mobile/)
+
