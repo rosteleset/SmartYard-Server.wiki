@@ -22,10 +22,11 @@
 | Silines    | [RODOS-8](https://silines.ru/rodos-8)                                              | Any stable                                       | |
 
 ## Client intercoms
-| Vendor | Model                                                                                                                                                                                        |
-|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Akuvox | [C313S](https://akuvox-rus.ru/produkty/ip-domofony/ip-domofony-klassa-standart/akuvox-c313s)<br>[C315S](https://akuvox-rus.ru/produkty/ip-domofony/ip-domofony-klassa-standart/akuvox-c315s) |
-| Beward | [SM700](https://www.beward.ru/katalog/ip-videodomofony/ustrojstva/sm700/)<br>[SM700W](https://www.beward.ru/katalog/ip-videodomofony/ustrojstva/sm700w/)                                     |
+| Vendor | Model | Notes                                                                                                                                                                                     |
+|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
+| Akuvox | [C313S](https://akuvox-rus.ru/produkty/ip-domofony/ip-domofony-klassa-standart/akuvox-c313s)<br>[C315S](https://akuvox-rus.ru/produkty/ip-domofony/ip-domofony-klassa-standart/akuvox-c315s) ||
+| Beward | [SM700](https://www.beward.ru/katalog/ip-videodomofony/ustrojstva/sm700/)<br>[SM700W](https://www.beward.ru/katalog/ip-videodomofony/ustrojstva/sm700w/)                                     ||
+| bas IP | [AZ-07L](https://www.bas-ip.ru/catalog/intercoms/az-07l-white-black/) | Install the Teledom application on your device
 
 # Smart configurator
 
