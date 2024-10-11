@@ -35,6 +35,9 @@ Reload nginx config.
 ## Add intercom
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/b082b825-45ee-4fc0-bfbd-99088eaf1b7f)
 
+#### Ufanet Secret Top
+API listens on port 85, so your URL will be ```http://<ip_address>:85```
+
 #### Sputnik Cloud
 * URL - Cloud API URL (usually https://api.sputnik.systems/query/). At the end, you need to add the device serial number (motherboard ID).
 * Credentials - your JWT token.
