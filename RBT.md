@@ -447,4 +447,12 @@ server/config/config.json
         "issues_version": "2"
     },
 ```
+# Asterisk
+Enable logs, edit file and restart asterisk service
+/etc/asterisk/logger.conf
+```
+[logfiles]
+fail2ban.log => notice
+full.log => debug,error,notice,verbose,warning
+```
 
