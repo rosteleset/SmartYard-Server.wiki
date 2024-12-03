@@ -7,7 +7,7 @@
 | Qtech      | [QDB-27C-H](https://www.qtech.ru/catalog/ip_doorphone/intercom_panels/qdb_27c_h)   | 227.221.3.89 |
 | Intersvyaz | [ISCOM X1 rev.2 (Sokol)](https://doc.is74.ru/books/umnyi-domofon-sokol-rev-2)      | 2.2.5.15.7 |                                                                                                                                                                                               |
 |            | [ISCOM X1 rev.5 (Sokol Plus)](https://doc.is74.ru/books/umnyi-domofon-sokol-plius) | 2.5.0.10.13       
-| Sputnik    | [Cloud](https://sputnik.systems/)                                                  | -                                                | Without motion detection and [FRS](https://github.com/rosteleset/frs) ⚠️ <br>Interaction via [Asgard API](https://sputnik-systems.github.io/asgard-doc/overview/introduction) |
+| Sputnik    | [Cloud](https://sputnik.systems/)                                                  |                                                 | No motion detection (required for [FRS](https://github.com/rosteleset/frs)) ⚠️ <br> No snapshots (required for [FRS](https://github.com/rosteleset/frs) and calls to mobile [app](https://github.com/rosteleset/SmartYard-Android)) ⚠️ <br> Video during a call only via WebRTC from a media server ⚠️ <br>Interaction via [Asgard API](https://sputnik-systems.github.io/asgard-doc/overview/introduction) |
 | Rubetek    | [RV-3434](https://support.rubetek.com/ru/access-control-system/docs/RV-3434/)      | 2024.02.132502542 | |                    
 | Ufanet     | [SECRET TOP T3 API](https://help-domovoy.tilda.ws/secrettop_ver_t3_api)            | 2.4.09.04 | Beta testing ⚠️ |
 
