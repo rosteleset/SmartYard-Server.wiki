@@ -38,6 +38,9 @@ Reload nginx config.
 #### Ufanet Secret Top
 API listens on port 85, so your URL will be ```http://<ip_address>:85```
 
+#### Rubetek RV-3434
+Requires manual configuration of discrete output logic (custom situation command -> Switch OFF). **Do this before adding intercom to RBT!**
+
 #### Sputnik Cloud
 * URL - Cloud API URL (usually https://api.sputnik.systems/query/). At the end, you need to add the device serial number (motherboard ID).
 * Credentials - your JWT token.
