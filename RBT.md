@@ -33,6 +33,9 @@ Reload nginx config.
 
 # Intercoms
 ## Add intercom
+> [!IMPORTANT]  
+> The intercom that you are adding to the system for the first time MUST be reset to factory settings!
+
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/b082b825-45ee-4fc0-bfbd-99088eaf1b7f)
 
 #### Ufanet Secret Top
