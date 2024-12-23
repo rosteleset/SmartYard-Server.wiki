@@ -462,6 +462,11 @@ Enable logs, edit file and restart asterisk service
 fail2ban.log => notice
 full.log => debug,error,notice,verbose,warning
 ```
+Reload logger after modify config:
+```
+asterisk  -x "logger reload"
+```
+
 ## PBX logs
 Enable PBX logs, edit file `/etc/asterisk/config.lua` set log.outfile
 
@@ -475,4 +480,10 @@ log.outfile = "/var/log/asterisk/pbx_lua.log"
 trunk = "first"
 lang = "ru"
 ```
+
+Reload module after modify config:
+```
+asterisk  -x "module reload pbx_lua"
+```
+
 
