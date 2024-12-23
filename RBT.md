@@ -464,7 +464,7 @@ full.log => debug,error,notice,verbose,warning
 ```
 Reload logger after modify config:
 ```
-asterisk  -x "logger reload"
+asterisk -x "logger reload"
 ```
 
 ## PBX logs
@@ -483,7 +483,7 @@ lang = "ru"
 
 Reload module after modify config:
 ```
-asterisk  -x "module reload pbx_lua"
+asterisk -x "module reload pbx_lua"
 ```
 
 
