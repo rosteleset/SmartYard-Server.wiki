@@ -62,6 +62,10 @@ Requires manual configuration of discrete output logic (custom situation command
 
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/dc0958da-b16e-4be9-b2e8-d49694dbe6ca)
 
+## Custom token for camera
+![image](https://github.com/user-attachments/assets/62e02a39-eda3-4961-bbe8-f3ec92e48fbf)
+
+
 ## Enable "City Cameras"
 Edit server config:
 server/config/config.json
