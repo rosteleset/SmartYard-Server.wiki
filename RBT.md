@@ -395,6 +395,7 @@ use previously created entities (intercom and camera)
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/8c20a552-ce0f-44b3-8cff-e50d17b3079f)
 
 5. Add flats  
+example 12 floors, 4 apartments per floor
 ![image](https://github.com/user-attachments/assets/ca816332-8810-4eff-8b0b-99c46e072bc9)
 
 
