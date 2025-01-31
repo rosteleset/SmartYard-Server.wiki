@@ -394,7 +394,12 @@ Example clent config
 use previously created entities (intercom and camera)   
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/8c20a552-ce0f-44b3-8cff-e50d17b3079f)
 
-5. Add flats   
+5. Add flats  
+![image](https://github.com/user-attachments/assets/ca816332-8810-4eff-8b0b-99c46e072bc9)
+
+
+
+add single flat: 
 set entrances for this flat  
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/8fd4d2c6-a630-4f47-b30d-c624b3cd11fc)
 
