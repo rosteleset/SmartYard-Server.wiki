@@ -496,4 +496,11 @@ Reload module after modify config:
 asterisk -x "module reload pbx_lua"
 ```
 
+## Disable personal flat code
+edit flat, set "door opening code" to 00000 for hide this feature in mobile app
+![image](https://github.com/user-attachments/assets/917452d1-ba06-4565-89b5-2adc49307afe)
+
+
+
+
 
