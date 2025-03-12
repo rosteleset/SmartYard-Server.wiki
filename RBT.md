@@ -503,7 +503,7 @@ edit flat, set "door opening code" to ``00000`` for hide this feature in mobile 
 
 ## fail2ban
 1. Install fail2ban
-2. Configure asterisk logs
+2. Configure asterisk [logs](https://github.com/rosteleset/SmartYard-Server/wiki/RBT#logs)
 3. Edit jail: /etc/fail2ban/jail.local 
 ```
 [DEFAULT]
