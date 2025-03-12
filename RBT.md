@@ -501,6 +501,24 @@ edit flat, set "door opening code" to ``00000`` for hide this feature in mobile 
 
 ![image](https://github.com/user-attachments/assets/917452d1-ba06-4565-89b5-2adc49307afe)
 
+## fail2ban
+1. install fail2ban
+2. edit jail: /etc/fail2ban/jail.local 
+```
+[DEFAULT]
+maxretry = 4
+findtime = 10
+bantime = 720
+action = firewallcmd-ipset
+ignoreip = 127.0.0.1/8
+
+[asterisk]
+enabled = true
+filter = asterisk
+action = iptables-allports[name=asterisk, protocol=all]
+logpath = /var/log/asterisk/fail2ban.log
+```
+
 
 
 
