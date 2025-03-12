@@ -502,8 +502,9 @@ edit flat, set "door opening code" to ``00000`` for hide this feature in mobile 
 ![image](https://github.com/user-attachments/assets/917452d1-ba06-4565-89b5-2adc49307afe)
 
 ## fail2ban
-1. install fail2ban
-2. edit jail: /etc/fail2ban/jail.local 
+1. Install fail2ban
+2. Configure asterisk logs
+2. Edit jail: /etc/fail2ban/jail.local 
 ```
 [DEFAULT]
 maxretry = 4
