@@ -30,9 +30,8 @@
 | bas IP | [AZ-07L](https://www.bas-ip.ru/catalog/intercoms/az-07l-white-black/) | Install the Teledom application on your device
 
 # Smart configurator
-
-> ⚠️\
-If you manually change any settings on the device (especially the settings described below), this means that you fully understand what you are doing and understand that these settings can be overwritten by the autoconfigurator.
+> [!WARNING]
+> If you manually change any settings on the device (especially the settings described below), this means that you fully understand what you are doing and understand that these settings can be overwritten by the autoconfigurator.
 
 Our solution automatically configures supported devices. It has two main stages - the initial configuring and the regular configuring.
 
@@ -51,8 +50,8 @@ The following things setting up here:
 
 So you can change some of these settings **at your own risk** and they will not be affected until you reset the device to factory settings.
 
-> 💡\
-If you need to reconfigure a device that has already been added, you need to reset it to factory settings and then bring up initial setup from the entrance menu or set the "Initial setup" panel settings to "Yes" and apply the settings.
+> [!TIP]
+> If you need to reconfigure a device that has already been added, you need to reset it to factory settings and then bring up initial setup from the entrance menu or set the "Initial setup" panel settings to "Yes" and apply the settings.
 
 ### Regular configuring
 These settings come from the database and server configuration file:
@@ -82,8 +81,8 @@ To manually start the configurator, you can use this command:
 php server/cli.php --autoconfigure-device=<domophone|camera> --id=<device ID> [--first-time]
 ```
 
-> ⚠️\
-We currently don't have a mechanism to track changes to the server config file, so if you make changes to the server _config.json_ file, you will have to run the configurator manually or click "Configure intercom" in the entrance menu to which the intercom is linked.
+> [!WARNING]
+> We currently don't have a mechanism to track changes to the server config file, so if you make changes to the server _config.json_ file, you will have to run the configurator manually or click "Configure intercom" in the entrance menu to which the intercom is linked.
 
-> 💡\
-As you can see, some device settings, such as picture settings, audio levels, audio samples, etc., are not tracked and not overwritten by RBT. You can change them as you wish.
+> [!NOTE]
+> As you can see, some device settings, such as picture settings, audio levels, audio samples, etc., are not tracked and not overwritten by RBT. You can change them as you wish.
