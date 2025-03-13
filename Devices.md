@@ -86,3 +86,26 @@ php server/cli.php --autoconfigure-device=<domophone|camera> --id=<device ID> [-
 
 > [!NOTE]
 > As you can see, some device settings, such as picture settings, audio levels, audio samples, etc., are not tracked and not overwritten by RBT. You can change them as you wish.
+
+# Custom class
+If you want to change or extend the behavior of the class responsible for the device, you can create a "custom" directory and place your own class with the same name as the original one inside it. The device loader first looks for a class in the "custom" directory. Such directories are not tracked by git. Below is an example in which one method is overridden for the device:
+
+```php
+<?php
+
+// /opt/rbt/server/hw/ip/domophone/is/custom/iscomx1plus.php
+
+namespace hw\ip\domophone\is\custom;
+
+class iscomx1plus extends \hw\ip\domophone\is\iscomx1plus
+{
+
+    public function configureEncoding(): void
+    {
+        $this->apiCall('/camera/audio', 'PUT', [
+            'aac_enable' => false,
+            'format' => 'PCMA',
+        ]);
+    }
+}
+```
