@@ -67,10 +67,10 @@ These settings come from the database and server configuration file:
     * CMS model (entrance settings -> CMS).
     * CMS matrix (CMS settings).
     * NTP (server _config.json_, `ntp_servers` section and timezone from city to region or "Europe/Moscow" timezone if not selected).
-    * Ticker text (entrance settings -> Caller ID).
+    * Ticker text (intercom settings -> Display OR entrance settings -> Caller ID if Display is empty).
 * For cameras:
     * Event server (server _config.json_, `syslog_servers` section).
-    * Motion detection settings (camera settings -> Secondary -> Detection Area).
+    * Motion detection settings (camera settings -> Detection).
     * NTP (server _config.json_, `ntp_servers` section and camera settings -> Secondary -> Timezone or "Europe/Moscow" timezone if not selected).
     * OSD text (camera settings -> Primary -> Name).
 
