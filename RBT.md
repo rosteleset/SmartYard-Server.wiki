@@ -31,6 +31,47 @@ Reload nginx config.
 
 ***
 
+# FALPRS
+Q: How to migrate from deprecated FRS to FALPRS?
+
+A: Please follow these steps:
+* If you haven't built the FALPRS project yet, please do so using [these instructions](https://github.com/rosteleset/falprs?tab=readme-ov-file#build_and_setup_falprs).
+* Use [these instructions](https://github.com/rosteleset/falprs?tab=readme-ov-file#frs_import_data) for importing data from the old FRS project.
+* Update RBT server config in **/opt/rbt/server/config.json** file. In frs->servers section add **api** attribute with value **frs** and replace value of **url** attribute to like **http://127.0.0.1:9051/frs/api/**. For more information see instructions in 
+ **/opt/rbt/server/config.sample.json5** file.
+
+Q: What to do if FALPRS and RBT are located on different servers?
+
+A: Suppose RBT has internal **192.168.0.1** host and can reach FALPRS at **192.168.0.2** host. In this case you have to replace **localhost** with **192.168.0.2** in the FALPRS configuration YAML file located in the **/opt/falprs** directory:
+```yaml
+frs-workflow:
+    config:
+        screenshots-url-prefix: 'http://192.168.0.2:9051/frs/screenshots/'  # Web URL prefix for faces screenshots
+
+lprs-workflow:
+    config:
+        screenshots-url-prefix: 'http://192.168.0.2:9051/lprs/'  # Web URL prefix for events' screenshots
+```
+Restart FALPRS.
+
+In RBT server configuration file (config.json):
+* inside "api"->"internal" replace 127.0.0.1 with **192.168.0.1**
+* inside "frs" section replace 127.0.0.1 with **192.168.0.2**
+
+In nginx configuration file add permission for FALPRS and RBT's internal address to access internal.php like this:
+```
+location = /internal.php {
+                allow 127.0.0.1;
+                allow 192.168.0.1;
+                allow 192.168.0.2;
+                deny all;
+                root /opt/rbt/server;
+                include snippets/fastcgi-php.conf;
+                fastcgi_pass unix:/var/run/php/php-fpm.sock;
+        }
+```
+Reload nginx config.
+
 # Intercoms
 ## Add intercom
 > [!IMPORTANT]  
