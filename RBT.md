@@ -100,7 +100,9 @@ See the corresponding question/answer in the FALPRS section if you have RBT and 
 * Click the Change button.
 
 ### Q: How to add a license plate number to open a barrier or gate?
-**A:** Go to the flat settings and select the Cars tab.
+**A:** Go to the flat settings and select the Cars tab. Enter one license plate number on each line, using numbers and capital letters of the English alphabet without any punctuation marks or spaces. Currently, Russian registration plates of type 1 (ГОСТ Р 50577-93) and 1А (ГОСТ Р 50577-2018) are supported. Once you have finished entering, click the Change button. For example:<br/>
+
+![image](https://github.com/user-attachments/assets/e0b18413-782c-428d-ab16-82cfe2c80022)
 
 ### Q: How to set up motion detection area for the face recognition system?
 **A:** Find your intercom camera in the Cameras list and click Change button. Choose Detection tab and set the rectangular area at the bottom of the image. For example:<br/>
