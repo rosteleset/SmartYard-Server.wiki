@@ -99,6 +99,9 @@ See the corresponding question/answer in the FALPRS section if you have RBT and 
 
 * Click the Change button.
 
+### Q: How to add a license plate number to open a barrier or gate?
+**A:** Go to the flat settings and select the Cars tab.
+
 ### Q: How to set up motion detection area for the face recognition system?
 **A:** Find your intercom camera in the Cameras list and click Change button. Choose Detection tab and set the rectangular area at the bottom of the image. For example:<br/>
 
