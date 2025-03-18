@@ -104,6 +104,19 @@ See the corresponding question/answer in the FALPRS section if you have RBT and 
 
 ![image](https://github.com/user-attachments/assets/6a7b8916-89e9-455c-9a88-2c16e1764c18)
 
+### Q: The face recognition system does not work well on Rubetek intercoms. How can I fix this?
+**A:** It is known that Rubetek takes a long time to give a snapshot and it has a small resolution. You need to specify the parameters for the face recognition system in the advanced settings of the intercom camera. Find your intercom camera in the Cameras list and click Change button. Choose Extended tab and set:
+```json
+{
+  "blur": 100,
+  "capture-timeout": 5,
+  "delay-between-frames": 0.001
+}
+```
+More information about video stream parameters can be found in the [API documentation](https://rosteleset.github.io/falprs/#/Host%20--%3E%20FRS/frs_addStream).
+
+***
+
 # Intercoms
 ## Add intercom
 > [!IMPORTANT]  
