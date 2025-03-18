@@ -69,18 +69,36 @@ location = /internal.php {
 ```
 Reload nginx config.
 
+### Q: How to set up license plate recognition in RBT?
+**A:** In RBT server configuration file (config.json) inside "frs"->"servers" section add new object and set attributes, for example:
+```yaml
+{
+    "api": "lprs"
+    "title": "LPRS server",
+    "url": "http://127.0.0.1:9051/lprs/api/"
+}
+```
+See the corresponding question/answer in the FALPRS section if you have RBT and FALPRS on different servers.
+
 ### Q: What kind of cameras does RBT support for license plate recognition?
 **A:** Supported cameras
 |Vendor|Model|Recommended FW|
 |-|-|-|
 |Brovotech|[IPC-MG7-5x60](https://www.brovotech.com/products/8mp-5mp-4mp-2mp-fixed-bullet-eizsense-network-camera)<br/>[IPC-MG7-3x60](https://www.brovotech.com/products/8mp-5mp-2mp-fixed-bullet-value-ir-network-camera)|Any stable|
 
+### Q: How to set up a camera to recognize license plates?
+**A:** Please follow the instructions below:
+* Add a camera and set Model that RBT supports for license plate recognition, set Credentials, set Name. For the Recognition Server parameter, from the drop-down list, specify the one that contains "api"="lprs" in the RBT config. FRS mode has three options: Off, Recognition, Detection. Off means that recognition is disabled. Recognition means that only registered license plates can open the gate or barrier. Detection means that any recognized vehicle number can open a gate or barrier (for example, any vehicle is allowed to leave the territory).<br/>
+
+![2025-03-18_13-11](https://github.com/user-attachments/assets/f241efbe-86ab-407c-af69-5a7ddf046465)
+
+* Click the Add button. The new camera should appear in the list.
+* 
+
 # Intercoms
 ## Add intercom
 > [!IMPORTANT]  
 > The intercom that you are adding to the system for the first time MUST be reset to factory settings!
-
-![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/b082b825-45ee-4fc0-bfbd-99088eaf1b7f)
 
 #### Ufanet Secret Top
 API listens on port 85, so your URL will be ```http://<ip_address>:85```
