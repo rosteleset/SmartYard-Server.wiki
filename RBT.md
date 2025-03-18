@@ -93,7 +93,16 @@ See the corresponding question/answer in the FALPRS section if you have RBT and 
 ![2025-03-18_13-11](https://github.com/user-attachments/assets/f241efbe-86ab-407c-af69-5a7ddf046465)
 
 * Click the Add button. The new camera should appear in the list.
-* 
+* Set the area in which license plates will be recognized. Find your camera in the list and click Change button. Choose Recognition tab and set an area. For example:<br/>
+
+![image](https://github.com/user-attachments/assets/e0869e77-7c63-4667-9e41-3f84c8564757)
+
+* Click the Change button.
+
+### Q: How to set up motion detection area for the face recognition system?
+**A:** Find your intercom camera in the Cameras list and click Change button. Choose Detection tab and set the rectangular area at the bottom of the image. For example:<br/>
+
+![image](https://github.com/user-attachments/assets/6a7b8916-89e9-455c-9a88-2c16e1764c18)
 
 # Intercoms
 ## Add intercom
