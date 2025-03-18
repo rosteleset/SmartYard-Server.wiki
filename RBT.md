@@ -1,7 +1,6 @@
 # FRS
-Q: What to do if FRS and RBT are located on different servers?
-
-A: Suppose RBT has internal **192.168.0.1** host and can reach FRS at **192.168.0.2** host. In this case you have to replace **localhost** with **192.168.0.2** in the FRS configuration file located in the /opt/frs directory:
+### Q: What to do if FRS and RBT are located on different servers?
+**A:** Suppose RBT has internal **192.168.0.1** host and can reach FRS at **192.168.0.2** host. In this case you have to replace **localhost** with **192.168.0.2** in the FRS configuration file located in the /opt/frs directory:
 ```
 ;Частичный URL для скриншотов со слэшем на конце
 http_server_screenshot_url=http://192.168.0.2:9051/static/screenshots/
@@ -32,17 +31,15 @@ Reload nginx config.
 ***
 
 # FALPRS
-Q: How to migrate from deprecated FRS to FALPRS?
-
-A: Please follow these steps:
+### Q: How to migrate from deprecated FRS to FALPRS?
+**A:** Please follow these steps:
 * If you haven't built the FALPRS project yet, please do so using [these instructions](https://github.com/rosteleset/falprs?tab=readme-ov-file#build_and_setup_falprs).
 * Use [these instructions](https://github.com/rosteleset/falprs?tab=readme-ov-file#frs_import_data) for importing data from the old FRS project.
 * Update RBT server config in **/opt/rbt/server/config.json** file. In frs->servers section add **api** attribute with value **frs** and replace value of **url** attribute to like **http://127.0.0.1:9051/frs/api/**. For more information see instructions in 
  **/opt/rbt/server/config.sample.json5** file.
 
-Q: What to do if FALPRS and RBT are located on different servers?
-
-A: Suppose RBT has internal **192.168.0.1** host and can reach FALPRS at **192.168.0.2** host. In this case you have to replace **localhost** with **192.168.0.2** in the FALPRS configuration YAML file located in the **/opt/falprs** directory:
+### Q: What to do if FALPRS and RBT are located on different servers?
+**A:** Suppose RBT has internal **192.168.0.1** host and can reach FALPRS at **192.168.0.2** host. In this case you have to replace **localhost** with **192.168.0.2** in the FALPRS configuration YAML file located in the **/opt/falprs** directory:
 ```yaml
 frs-workflow:
     config:
@@ -71,6 +68,12 @@ location = /internal.php {
         }
 ```
 Reload nginx config.
+
+### Q: What kind of cameras does RBT support for license plate recognition?
+**A:** Supported cameras
+|Vendor|Model|Recommended FW|
+|-|-|-|
+|Brovotech|[IPC-MG7-5x60](https://www.brovotech.com/products/8mp-5mp-4mp-2mp-fixed-bullet-eizsense-network-camera)<br/>[IPC-MG7-3x60](https://www.brovotech.com/products/8mp-5mp-2mp-fixed-bullet-value-ir-network-camera)|Any stable|
 
 # Intercoms
 ## Add intercom
