@@ -153,6 +153,8 @@ When using firmware **older than version 2024.08**, manual configuration of the 
 > 
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/807d675a-41d0-4c1b-9ed6-857edbd9a96b)
 
+For city cameras, the **Name** field has the format: camera name/installation address. In the mobile application, it is shown on two lines.
+
 **Secondary tab**   
 > Geo coordinates: Latitude,longitude for positioning on the map  
 > Common:  enable camera in "City Cameras" on mobile app
