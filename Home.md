@@ -26,3 +26,5 @@ Mediaresources (audio, video, presentations)
 
 [MOBILE API](https://rosteleset.github.io/SmartYard-Server/doc/mobile/)
 
+[Get started](https://github.com/rosteleset/SmartYard-Server/wiki/RBT#get-started)
+
