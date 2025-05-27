@@ -4,6 +4,7 @@ Welcome to the SmartYard-Server wiki!
 SmartYard-Server is a completely stand-alone server application for launching intercom and video surveillance services.
 
 # Features
+[Get started](https://github.com/rosteleset/SmartYard-Server/wiki/RBT#get-started)
 
 # System requirements
 ## System
@@ -26,5 +27,5 @@ Mediaresources (audio, video, presentations)
 
 [MOBILE API](https://rosteleset.github.io/SmartYard-Server/doc/mobile/)
 
-[Get started](https://github.com/rosteleset/SmartYard-Server/wiki/RBT#get-started)
+
 
