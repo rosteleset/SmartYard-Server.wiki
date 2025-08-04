@@ -9,7 +9,7 @@
 |            | [ISCOM X1 rev.5 (Sokol Plus)](https://doc.is74.ru/books/umnyi-domofon-sokol-plius) | 2.5.0.10.13       
 | Sputnik    | [Cloud](https://sputnik.systems/)                                                  |                                                 | No motion detection (required for [FRS](https://github.com/rosteleset/frs)) ⚠️ <br> No snapshots (required for [FRS](https://github.com/rosteleset/frs) and calls to mobile [app](https://github.com/rosteleset/SmartYard-Android)) ⚠️ <br> Video during a call only via WebRTC from a media server ⚠️ <br>Interaction via [Asgard API](https://studio.apollographql.com/public/Asgard-API/variant/current/home) |
 | Rubetek    | [RV-3434](https://support.rubetek.com/ru/access-control-system/docs/RV-3434/)      | 2025.04.171131928 (http)<br>2025.04.171131939 (https) | |                    
-| Ufanet     | [SECRET TOP T3 API](https://help-domovoy.tilda.ws/secrettop_ver_t3_api)<br>[SECRET TOP T4 API](https://help-domovoy.tilda.ws/secrettop_ver_t4_api)            | 2.5.03.21 | Beta testing ⚠️ |
+| Ufanet     | [SECRET TOP T3 API](https://help-domovoy.tilda.ws/secrettop_ver_t3_api)<br>[SECRET TOP T4 API](https://help-domovoy.tilda.ws/secrettop_ver_t4_api)            | [2.5.06.30](https://secretapi.ufanet.ru/ru/proj) | Beta testing ⚠️ |
 
 ### Single subscriber
 | Vendor | Model                                                                                                           | Recommended FW                           | Note |
