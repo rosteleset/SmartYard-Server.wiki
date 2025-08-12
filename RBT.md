@@ -118,6 +118,11 @@ See the corresponding question/answer in the FALPRS section if you have RBT and 
 ```
 
 ### Q: The face recognition system does not work well on Rubetek intercoms. How can I fix this?
+
+> [!IMPORTANT]
+> Make sure your device is running firmware 2025.04.171131928 or later. This firmware version fixes the slow snapshots issue.
+> In this case, no extra parameters are required for FRS and you can skip the next answer.
+
 **A:** It is known that Rubetek takes a long time to give a snapshot and it has a small resolution. You need to specify the parameters for the face recognition system in the advanced settings of the intercom camera. Find your intercom camera in the Cameras list and click Change button. Choose Extended tab and set:
 ```json
 {
