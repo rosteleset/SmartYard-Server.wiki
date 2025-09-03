@@ -35,8 +35,11 @@ Reload nginx config.
 **A:** Please follow these steps:
 * If you haven't built the FALPRS project yet, please do so using [these instructions](https://github.com/rosteleset/falprs?tab=readme-ov-file#build_and_setup_falprs).
 * Use [these instructions](https://github.com/rosteleset/falprs?tab=readme-ov-file#frs_import_data) for importing data from the old FRS project.
+* Stop FALPRS service if it is running.
 * Update RBT server config in **/opt/rbt/server/config.json** file. In frs->servers section add **api** attribute with value **frs** and replace value of **url** attribute to like **http://127.0.0.1:9051/frs/api/**. For more information see instructions in 
  **/opt/rbt/server/config.sample.json5** file.
+* In cameras table at the frs column of the RBT database replace old values **http://127.0.0.1:9051** with **http://127.0.0.1:9051/frs/api/**
+* Start FALPRS service.
 
 ### Q: What to do if FALPRS and RBT are located on different servers?
 **A:** Suppose RBT has internal **192.168.0.1** host and can reach FALPRS at **192.168.0.2** host. In this case you have to replace **localhost** with **192.168.0.2** in the FALPRS configuration YAML file located in the **/opt/falprs** directory:
