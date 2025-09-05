@@ -1,4 +1,10 @@
 # FRS
+### Q: What to do if you need to change the IP address of FRS?
+* Stop FRS service if it is running.
+* Update section frs->servers of the RBT server config in **/opt/rbt/server/config.json** file with new values.
+* In the **RBT database**, for all records in the **cameras** table, in the **frs** column, replace the old value (e.g. **http://127.0.0.1:9051**) with the new one (e.g. **http://127.0.0.10:9051**).
+* Start FRS service.
+
 ### Q: What to do if FRS and RBT are located on different servers?
 **A:** Suppose RBT has internal **192.168.0.1** host and can reach FRS at **192.168.0.2** host. In this case you have to replace **localhost** with **192.168.0.2** in the FRS configuration file located in the /opt/frs directory:
 ```
@@ -38,7 +44,13 @@ Reload nginx config.
 * Stop FALPRS service if it is running.
 * Update RBT server config in **/opt/rbt/server/config.json** file. In frs->servers section add **api** attribute with value **frs** and replace value of **url** attribute to like **http://127.0.0.1:9051/frs/api/**. For more information see instructions in 
  **/opt/rbt/server/config.sample.json5** file.
-* In cameras table at the frs column of the RBT database replace old values **http://127.0.0.1:9051** with **http://127.0.0.1:9051/frs/api/**
+* In the **RBT database**, for all records in the **cameras** table, in the **frs** column, replace the old value (e.g. **http://127.0.0.1:9051**) with the new one (e.g. **http://127.0.0.1:9051/frs/api/**).
+* Start FALPRS service.
+
+### Q: What to do if you need to change the IP address of FALPRS?
+* Stop FALPRS service if it is running.
+* Update section frs->servers of the RBT server config in **/opt/rbt/server/config.json** file with new values.
+* In the **RBT database**, for all records in the **cameras** table, in the **frs** column, replace the old value (e.g. **http://127.0.0.1:9051/frs/api/**) with the new one (e.g. **http://127.0.0.10:9051/frs/api/**).
 * Start FALPRS service.
 
 ### Q: What to do if FALPRS and RBT are located on different servers?
