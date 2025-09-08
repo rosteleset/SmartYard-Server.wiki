@@ -2,7 +2,7 @@
 ### Q: What to do if you need to change the IP address of FRS?
 * Stop FRS service if it is running.
 * Update section frs->servers of the RBT server config in **/opt/rbt/server/config.json** file with new values.
-* In the **RBT database**, for all records in the **cameras** table, in the **frs** column, replace the old value (e.g. **http://127.0.0.1:9051**) with the new one (e.g. **http://127.0.0.10:9051**).
+* > **Important!**. In the **RBT database**, for all records in the **cameras** table, in the **frs** column, replace the old value (e.g. **http://127.0.0.1:9051**) with the new one (e.g. **http://127.0.0.10:9051**).
 * Start FRS service.
 
 ### Q: What to do if FRS and RBT are located on different servers?
@@ -44,13 +44,13 @@ Reload nginx config.
 * Stop FALPRS service if it is running.
 * Update RBT server config in **/opt/rbt/server/config.json** file. In frs->servers section add **api** attribute with value **frs** and replace value of **url** attribute to like **http://127.0.0.1:9051/frs/api/**. For more information see instructions in 
  **/opt/rbt/server/config.sample.json5** file.
-* In the **RBT database**, for all records in the **cameras** table, in the **frs** column, replace the old value (e.g. **http://127.0.0.1:9051**) with the new one (e.g. **http://127.0.0.1:9051/frs/api/**).
+* > **Important!** In the **RBT database**, for all records in the **cameras** table, in the **frs** column, replace the old value (e.g. **http://127.0.0.1:9051**) with the new one (e.g. **http://127.0.0.1:9051/frs/api/**).
 * Start FALPRS service.
 
 ### Q: What to do if you need to change the IP address of FALPRS?
 * Stop FALPRS service if it is running.
 * Update section frs->servers of the RBT server config in **/opt/rbt/server/config.json** file with new values.
-* In the **RBT database**, for all records in the **cameras** table, in the **frs** column, replace the old value (e.g. **http://127.0.0.1:9051/frs/api/**) with the new one (e.g. **http://127.0.0.10:9051/frs/api/**).
+* > **Important!** In the **RBT database**, for all records in the **cameras** table, in the **frs** column, replace the old value (e.g. **http://127.0.0.1:9051/frs/api/**) with the new one (e.g. **http://127.0.0.10:9051/frs/api/**).
 * Start FALPRS service.
 
 ### Q: What to do if FALPRS and RBT are located on different servers?
