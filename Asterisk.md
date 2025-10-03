@@ -1,4 +1,4 @@
-
+# Example configs
 Minimal config to start asterisk from  NAT.  
 add your local_net, external_media_address and external_signaling_address to file
 
