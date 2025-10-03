@@ -33,3 +33,55 @@ SIP udp port 5060
 RTP udp port range 10000-20000
 
 Disable SIP ALG to your router
+
+
+# Soncierge and SOS support
+
+In the intercom settings, specify the concierge and SOS numbers in the format
+PJSIP/extension
+
+<img width="722" height="670" alt="image" src="https://github.com/user-attachments/assets/b13069bd-6644-432a-8f71-56052271f5ab" />
+
+Create local accounts for the concierge and SOS
+
+`/etc/asterisk/phones/1010.conf`
+
+`````bash
+[1010]
+type = aor
+max_contacts = 1
+remove_existing = yes
+
+[1010]
+type = auth
+username = 1010
+password = Soncierge_passwd
+
+[1010]
+type = endpoint
+context = default
+disallow = all
+allow = alaw
+allow = ulaw
+rtp_symmetric = yes
+force_rport = yes
+rewrite_contact = yes
+timers = no
+direct_media = no
+inband_progress = no
+allow_subscribe = yes
+dtmf_mode = rfc4733
+ice_support = no
+send_pai = yes
+send_rpid = yes
+trust_id_inbound = yes
+trust_id_outbound = yes
+auth = 1010
+outbound_auth = 1010
+aors = 1010
+callerid = "Soncierge" <1010>
+
+`````
+
+
+
