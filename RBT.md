@@ -100,6 +100,7 @@ See the corresponding question/answer in the FALPRS section if you have RBT and 
 |Vendor|Model|Recommended FW|
 |-|-|-|
 |Brovotech|[IPC-MG7-5x60](https://www.brovotech.com/products/8mp-5mp-4mp-2mp-fixed-bullet-eizsense-network-camera)<br/>[IPC-MG7-3x60](https://www.brovotech.com/products/8mp-5mp-2mp-fixed-bullet-value-ir-network-camera)|Any stable|
+|iPera|[iFLOW F-IC-2146CM](https://iflow-tech.ru/products/videocamery/ip-cameri-lite-eco-value/f-ic-2146cm-2-8mm/?sphrase_id=24497)|Any stable|
 
 ### Q: How to set up a camera to recognize license plates?
 **A:** Please follow the instructions below:
