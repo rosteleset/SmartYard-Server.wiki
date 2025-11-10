@@ -629,37 +629,7 @@ server/config/config.json
     },
 ```
 # Asterisk
-## Logs
-Enable logs, edit file and restart asterisk service
-/etc/asterisk/logger.conf
-```
-[logfiles]
-fail2ban.log => notice
-full.log => debug,error,notice,verbose,warning
-```
-Reload logger after modify config:
-```
-asterisk -x "logger reload"
-```
 
-## PBX logs
-Enable PBX logs, edit file `/etc/asterisk/config.lua` set log.outfile
-
-```
-realm = "rbt"
-dm_server = "http://127.0.0.1/asterisk/extensions"
-redis_server_host = "127.0.0.1"
-redis_server_port = 6379
-redis_server_auth = "qqq"
-log.outfile = "/var/log/asterisk/pbx_lua.log"
-trunk = "first"
-lang = "ru"
-```
-
-Reload module after modify config:
-```
-asterisk -x "module reload pbx_lua"
-```
 
 ## Disable personal flat code
 edit flat, set "door opening code" to ``00000`` for hide this feature in mobile app
