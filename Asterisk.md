@@ -83,7 +83,7 @@ callerid = "Soncierge" <1010>
 
 `````
 
-## Logs
+# Logs
 Enable logs, edit file and restart asterisk service
 /etc/asterisk/logger.conf
 ```
@@ -96,7 +96,7 @@ Reload logger after modify config:
 asterisk -x "logger reload"
 ```
 
-## PBX logs
+# PBX logs
 Enable PBX logs, edit file `/etc/asterisk/config.lua` set log.outfile
 
 ```
