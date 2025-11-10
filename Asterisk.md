@@ -115,4 +115,39 @@ Reload module after modify config:
 asterisk -x "module reload pbx_lua"
 ```
 
+## fail2ban
+1. Install fail2ban
+2. Configure asterisk [logs](https://github.com/rosteleset/SmartYard-Server/wiki/RBT#logs)
+3. Edit jail: /etc/fail2ban/jail.local 
+```
+[DEFAULT]
+maxretry = 4
+findtime = 10
+bantime = 720
+action = firewallcmd-ipset
+ignoreip = 127.0.0.1/8
+
+[asterisk]
+enabled = true
+filter = asterisk
+action = iptables-allports[name=asterisk, protocol=all]
+logpath = /var/log/asterisk/fail2ban.log
+```
+
+4. Restart fail2ban
+```
+systemctl  restart fail2ban.service
+```
+
+5. Show status fail2ban
+```
+fail2ban-client status asterisk
+
+```
+6. Show banned IP address
+```
+iptables -L -v -n
+```
+
+
 
