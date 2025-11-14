@@ -569,7 +569,7 @@ add single flat:
 set entrances for this flat  
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/8fd4d2c6-a630-4f47-b30d-c624b3cd11fc)
 
-6. Add mobile subscribers for flat   
+### 6. Add mobile subscribers for flat   
 
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/2a222f14-4f12-4f52-9baf-92382f6790c5)
 
