@@ -40,7 +40,7 @@ Reload nginx config.
 ### Q: How to migrate from deprecated FRS to FALPRS?
 **A:** Please follow these steps:
 * If you haven't built the FALPRS project yet, please do so using [these instructions](https://github.com/rosteleset/falprs?tab=readme-ov-file#build_and_setup_falprs).
-* Use [these instructions](https://github.com/rosteleset/falprs?tab=readme-ov-file#frs_import_data) for importing data from the old FRS project.
+* Use [these instructions](https://github.com/rosteleset/falprs?tab=readme-ov-file#frs_sync_data) for syncing data with the old FRS project.
 * Stop FALPRS service if it is running.
 * Update RBT server config in **/opt/rbt/server/config.json** file. In frs->servers section add **api** attribute with value **frs** and replace value of **url** attribute to like **http://127.0.0.1:9051/frs/api/**. For more information see instructions in 
  **/opt/rbt/server/config.sample.json5** file.
