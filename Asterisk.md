@@ -55,7 +55,7 @@ remove_existing = yes
 [1010]
 type = auth
 username = 1010
-password = Soncierge_passwd
+password = concierge_passwd
 
 [1010]
 type = endpoint
@@ -79,7 +79,7 @@ trust_id_outbound = yes
 auth = 1010
 outbound_auth = 1010
 aors = 1010
-callerid = "Soncierge" <1010>
+callerid = "Ludvig Aristarhovich" <1010>
 
 `````
 
