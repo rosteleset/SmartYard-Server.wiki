@@ -16,7 +16,8 @@
 | Vendor | Model                                                                                                           | Recommended FW                           | Note |
 |--------|-----------------------------------------------------------------------------------------------------------------|------------------------------------------|------|
 | Beward | DS                                                                                                              | Any stable                               | The manufacturer sometimes releases models with new names, but their functionality and API remain unchanged for the most part. However, each new model REQUIRES testing before use. |
-| Akuvox | [E12S / E12W](https://akuvox-rus.ru/produkty/ip-vyzyvnye-paneli/ip-vyzyvnye-paneli-klassa-standart/akuvox-e12w) | 12.30.2.102 (v1.0)<br>312.30.10.9 (v2.0) | We recommend using a v2.0 device: it has better sound and image and it is more stable  |
+| Akuvox | [E12S / E12W](https://knowledge.akuvox.com/docs/akuvox-e12-series-door-phone-administrator-guide) | [12.30.2.102 (v1.0)](https://knowledge.akuvox.com/docs/e12-firmware)<br>[312.30.10.9 (v2.0)](https://knowledge.akuvox.com/docs/e12-v20-firmware) | We recommend using a v2.0 device: it has better sound and image and it is more stable.  |
+|        | [R20A](https://knowledge.akuvox.com/docs/r20-door-phone-admin-guide) | [320.30.11.53 (v5.0)](https://knowledge.akuvox.com/docs/sv823320-version) | Only v5.0 has been tested. |
 
 ## Controllers | relays | ACS
 | Vendor     | Model                                                                              | Recommended FW                                   | Note                                                                                                                                                                                          |
