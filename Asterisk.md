@@ -41,11 +41,10 @@ If you want to use custom numbers, for example, assign each intercom its own num
 
 <img width="722" height="670" alt="image" src="https://github.com/user-attachments/assets/b13069bd-6644-432a-8f71-56052271f5ab" />
 
-Then create local accounts for concierge and SOS:
-
-`/etc/asterisk/phones/1010.conf`
-
+Then put local accounts for concierge and SOS to `/etc/asterisk/phones/*.conf`. For example:
 ```
+; /etc/asterisk/phones/1010.conf
+
 [1010]
 type = aor
 max_contacts = 1
