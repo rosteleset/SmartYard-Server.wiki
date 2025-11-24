@@ -164,6 +164,8 @@ If you want to use a custom display image, you can put it in ```/opt/rbt/server/
 #### Rubetek RV-3434
 When using firmware **older than version 2024.08**, manual configuration of the discrete output logic is required (custom situation command -> Switch OFF). **Do this before adding intercom to RBT!**
 
+If you want to use a custom image, a default image, or cyclic text, set them directly through the device's WEB interface. The autoconfigurator will skip these three display types, and your settings will remain unchanged.
+
 #### Sputnik Cloud
 * URL - Cloud API URL (usually https://api.sputnik.systems/query/). At the end, you need to add the device serial number (motherboard ID).
 * Credentials - your JWT token.
