@@ -35,18 +35,17 @@ RTP udp port range 10000-20000
 Disable SIP ALG to your router
 
 
-# Soncierge and SOS support
+# Custom concierge and SOS numbers
 
-In the intercom settings, specify the concierge and SOS numbers in the format
-PJSIP/extension
+If you want to use custom numbers, for example, assign each intercom its own number to call the SOS or the concierge, the behavior can be overridden. In the intercom settings, specify the concierge and SOS numbers in the format `PJSIP/extension`:
 
 <img width="722" height="670" alt="image" src="https://github.com/user-attachments/assets/b13069bd-6644-432a-8f71-56052271f5ab" />
 
-Create local accounts for the concierge and SOS
+Then create local accounts for concierge and SOS:
 
 `/etc/asterisk/phones/1010.conf`
 
-`````bash
+```
 [1010]
 type = aor
 max_contacts = 1
@@ -79,8 +78,12 @@ auth = 1010
 outbound_auth = 1010
 aors = 1010
 callerid = "Ludvig Aristarhovich" <1010>
+```
 
-`````
+Reload PJSIP:
+```bash
+sudo asterisk -x "module reload res_pjsip"
+```
 
 # Logs
 Enable logs, edit file and restart asterisk service
