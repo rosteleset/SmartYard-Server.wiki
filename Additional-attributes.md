@@ -1,4 +1,4 @@
-Both intercoms and cameras have an **Extended** tab, where all additional device attributes are placed inside the JSON object.
+Both intercoms and cameras have an [**Extended**](https://github.com/user-attachments/assets/90a78136-70f0-40d7-b63b-7425fbe5c8e0) tab, where all additional device attributes are placed inside the JSON object.
 
 ## Intercom
 ### forceFlatExtension
