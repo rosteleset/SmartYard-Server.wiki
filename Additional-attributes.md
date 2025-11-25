@@ -19,3 +19,12 @@ Call to the flat with ID 1234:
 ```
 
 ## Camera
+### snapshotUrl
+Use the specified URL to fetch a snapshot. This can be useful for cameras that are not supported by SmartYard, dummy devices, or other [non-standard](https://sputnik.systems/) devices.
+
+Example:
+```json
+{
+    "snapshotUrl": "https://cdn0.tnwcdn.com/wp-content/blogs.dir/1/files/2021/11/Memesyndi.jpg"
+}
+```
