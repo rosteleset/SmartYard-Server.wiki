@@ -28,3 +28,14 @@ Example:
     "snapshotUrl": "https://cdn0.tnwcdn.com/wp-content/blogs.dir/1/files/2021/11/Memesyndi.jpg"
 }
 ```
+
+### FALPRS (FRS) parameters
+Camera attributes also contains parameters used by [FALPRS](https://github.com/rosteleset/falprs) (FRS). For detailed information about these parameters, see the [documentation](https://rosteleset.github.io/falprs/#/Host%20--%3E%20FRS/frs_addStream) under "Schema" → "config".
+
+Parameters are placed in the JSON as-is, for example:
+```json
+{
+    "blur": 100,
+    "capture-timeout": "5s"
+}
+```
