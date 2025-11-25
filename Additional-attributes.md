@@ -30,12 +30,14 @@ Example:
 ```
 
 ### FALPRS (FRS) parameters
-Camera attributes also contains parameters used by [FALPRS](https://github.com/rosteleset/falprs) (FRS). For detailed information about these parameters, see the [documentation](https://rosteleset.github.io/falprs/#/Host%20--%3E%20FRS/frs_addStream) under "Schema" → "config".
+Camera attributes also contain parameters used by [FALPRS](https://github.com/rosteleset/falprs) (FRS). For detailed information about these parameters, see the [documentation](https://rosteleset.github.io/falprs/#/Host%20--%3E%20FRS/frs_addStream) under **Schema → config**.
 
 Parameters are placed in the JSON as-is, for example:
 ```json
 {
+    "nonFalprsAttribute": "foo",
     "blur": 100,
-    "capture-timeout": "5s"
+    "capture-timeout": "5s",
+    "otherNonFalprsAttribute": "bar"
 }
 ```
