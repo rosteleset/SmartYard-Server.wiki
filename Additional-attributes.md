@@ -18,4 +18,4 @@ Call to the flat with ID 1234:
 }
 ```
 
-### Camera
+## Camera
