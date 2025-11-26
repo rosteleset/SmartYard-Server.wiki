@@ -21,6 +21,31 @@ Call to the flat with ID 1234:
 }
 ```
 
+### doorOpeningUrls
+Allows specifying custom URLs used to trigger door opening. This can be useful when working with a dummy device. For devices that already support a built-in door-opening mechanism, this attribute **overrides the default behavior** according to the provided configuration.
+
+> [!NOTE]
+> This attribute is used only when the door is opened via the mobile API (i.e., from the mobile app).
+
+A list of URLs can be provided as an array, where each entry corresponds to the index of the door being opened (0, 1, 2, ...):
+```json
+{
+    "doorOpeningUrls": [
+        "http://admin:qwerty123@192.168.13.104/cgi-bin/intercom_cgi?action=maindoor",
+        "https://webhook.site/c0424ce5-041a-484e-9a3e-f0477c630b1e"
+    ]
+}
+```
+
+It may also be an object, for example when you need to override the behavior of only the second door (with index 1):
+```json
+{
+    "doorOpeningUrls": {
+        "1": "http://admin:qwerty123@192.168.13.104/cgi-bin/intercom_cgi?action=maindoor"
+    }
+}
+```
+
 ## Camera
 ### snapshotUrl
 Use the specified URL to fetch a snapshot. This can be useful for cameras that are not supported by **SmartYard**, dummy devices, or other [non-standard](https://sputnik.systems/) devices.
