@@ -27,7 +27,7 @@ Allows specifying custom URLs used to trigger door opening. This can be useful w
 > [!NOTE]
 > This attribute is used only when the door is opened via the mobile API (i.e., from the mobile app).
 
-A list of URLs can be provided as an array, where each entry corresponds to the index of the door being opened (0, 1, 2, ...):
+A list of URLs can be provided as an array, where each entry corresponds to the index of the door being opened (0, 1, 2...):
 ```json
 {
     "doorOpeningUrls": [
