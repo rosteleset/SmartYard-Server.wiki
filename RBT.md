@@ -409,7 +409,7 @@ In **backends** section add configuration parameters, replacing where required w
             "backend": "internal"
         },
 
-        "issue_adapter": {
+        "issueAdapter": {
             "backend": "teledom",
             "tt_url": "https://example.com/frontend/tt",
             "tt_token": "<!-- your app_user token --!>",
