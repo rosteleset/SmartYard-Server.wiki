@@ -380,22 +380,20 @@ In **mobile** section add:
 ```
 In **backends** section add configuration parameters, replacing where required with your values (i.e **mqtt**, **tt_url** and later **tt_token**):
 ```json
+{
+    "backends": {
         "tt": {
             "backend": "mongo"
         },
-
         "tt_journal": {
             "backend": "clickhouse"
         },
-
         "files": {
             "backend": "mongo"
         },
-
         "cs": {
             "backend": "internal"
         },
-
         "mqtt": {
             "backend": "internal",
             "agent": "http://127.0.0.1:8082/broadcast",
@@ -403,61 +401,58 @@ In **backends** section add configuration parameters, replacing where required w
             "mqtt": "mqtt://127.0.0.1:1883",
             "username": "rbt",
             "password": "YOUR-MQTT-PASSWORD"
-        }
-
+        },
         "groups": {
             "backend": "internal"
         },
-
         "issueAdapter": {
             "backend": "teledom",
             "tt_url": "https://example.com/frontend/tt",
             "tt_token": "<!-- your app_user token --!>",
             "anti_spam_interval": 86400,
-
-            "requestCallback" : {
+            "requestCallback": {
                 "project": "APP",
                 "workflow": "Mobile",
                 "subject": "Запрос обратного звонка",
                 "catalog": "Обратный звонок",
                 "assigned": "callcenter"
             },
-            "requestFragment" : {
+            "requestFragment": {
                 "project": "APP",
                 "workflow": "Mobile",
                 "subject": "Запрос видео фрагмента",
                 "catalog": "Видео фрагмент",
                 "assigned": "cctv-managers"
             },
-            "removeAddress" : {
+            "removeAddress": {
                 "project": "APP",
                 "workflow": "Mobile",
                 "subject": "Удаление адреса из приложения",
                 "catalog": "Работа с адресами",
                 "assigned": "callcenter"
             },
-            "connectServicesNoCommon" : {
+            "connectServicesNoCommon": {
                 "project": "APP",
                 "workflow": "Mobile",
                 "subject": "Подключение услуг (нет общедомовых)",
                 "catalog": "Услуги",
                 "assigned": "callcenter"
             },
-            "connectServicesHasCommon" : {
+            "connectServicesHasCommon": {
                 "project": "APP",
                 "workflow": "Mobile",
                 "subject": "Подключение услуг (есть общедомовые)",
                 "catalog": "Услуги",
                 "assigned": "callcenter"
             },
-            "connectServicesNoNetwork" : {
+            "connectServicesNoNetwork": {
                 "project": "APP",
                 "workflow": "Mobile",
                 "subject": "Подключение услуг (нет присутствия)",
                 "catalog": "Услуги",
                 "assigned": "callcenter"
             },
-            "requestQRCodeOffice" : {
+            "requestQRCodeOffice": {
                 "project": "APP",
                 "workflow": "Mobile",
                 "subject": "QR-код",
@@ -465,7 +460,7 @@ In **backends** section add configuration parameters, replacing where required w
                 "assigned": "office",
                 "_cf_qr_delivery": "Самовывоз"
             },
-            "requestQRCodeCourier" : {
+            "requestQRCodeCourier": {
                 "project": "APP",
                 "workflow": "Mobile",
                 "subject": "QR-код",
@@ -473,14 +468,16 @@ In **backends** section add configuration parameters, replacing where required w
                 "assigned": "office",
                 "_cf_qr_delivery": "Курьер"
             },
-            "requestCredentials" : {
+            "requestCredentials": {
                 "project": "APP",
                 "workflow": "Mobile",
                 "subject": "Напоминание логина/пароля",
                 "catalog": "Договор",
                 "assigned": "callcenter"
             }
-        },
+        }
+    }
+}
 ```
 ## Client Config
 In client config these modules should be included:
