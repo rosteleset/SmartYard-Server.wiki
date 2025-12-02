@@ -380,104 +380,100 @@ In **mobile** section add:
 ```
 In **backends** section add configuration parameters, replacing where required with your values (i.e **mqtt**, **tt_url** and later **tt_token**):
 ```json
-{
-    "backends": {
-        "tt": {
-            "backend": "mongo"
+    "tt": {
+        "backend": "mongo"
+    },
+    "tt_journal": {
+        "backend": "clickhouse"
+    },
+    "files": {
+        "backend": "mongo"
+    },
+    "cs": {
+        "backend": "internal"
+    },
+    "mqtt": {
+        "backend": "internal",
+        "agent": "http://127.0.0.1:8082/broadcast",
+        "ws": "wss://YOUR-RBT-SERVER/mqtt",
+        "mqtt": "mqtt://127.0.0.1:1883",
+        "username": "rbt",
+        "password": "YOUR-MQTT-PASSWORD"
+    },
+    "groups": {
+        "backend": "internal"
+    },
+    "issueAdapter": {
+        "backend": "teledom",
+        "tt_url": "https://example.com/frontend/tt",
+        "tt_token": "<!-- your app_user token --!>",
+        "anti_spam_interval": 86400,
+        "requestCallback": {
+            "project": "APP",
+            "workflow": "Mobile",
+            "subject": "Запрос обратного звонка",
+            "catalog": "Обратный звонок",
+            "assigned": "callcenter"
         },
-        "tt_journal": {
-            "backend": "clickhouse"
+        "requestFragment": {
+            "project": "APP",
+            "workflow": "Mobile",
+            "subject": "Запрос видео фрагмента",
+            "catalog": "Видео фрагмент",
+            "assigned": "cctv-managers"
         },
-        "files": {
-            "backend": "mongo"
+        "removeAddress": {
+            "project": "APP",
+            "workflow": "Mobile",
+            "subject": "Удаление адреса из приложения",
+            "catalog": "Работа с адресами",
+            "assigned": "callcenter"
         },
-        "cs": {
-            "backend": "internal"
+        "connectServicesNoCommon": {
+            "project": "APP",
+            "workflow": "Mobile",
+            "subject": "Подключение услуг (нет общедомовых)",
+            "catalog": "Услуги",
+            "assigned": "callcenter"
         },
-        "mqtt": {
-            "backend": "internal",
-            "agent": "http://127.0.0.1:8082/broadcast",
-            "ws": "wss://YOUR-RBT-SERVER/mqtt",
-            "mqtt": "mqtt://127.0.0.1:1883",
-            "username": "rbt",
-            "password": "YOUR-MQTT-PASSWORD"
+        "connectServicesHasCommon": {
+            "project": "APP",
+            "workflow": "Mobile",
+            "subject": "Подключение услуг (есть общедомовые)",
+            "catalog": "Услуги",
+            "assigned": "callcenter"
         },
-        "groups": {
-            "backend": "internal"
+        "connectServicesNoNetwork": {
+            "project": "APP",
+            "workflow": "Mobile",
+            "subject": "Подключение услуг (нет присутствия)",
+            "catalog": "Услуги",
+            "assigned": "callcenter"
         },
-        "issueAdapter": {
-            "backend": "teledom",
-            "tt_url": "https://example.com/frontend/tt",
-            "tt_token": "<!-- your app_user token --!>",
-            "anti_spam_interval": 86400,
-            "requestCallback": {
-                "project": "APP",
-                "workflow": "Mobile",
-                "subject": "Запрос обратного звонка",
-                "catalog": "Обратный звонок",
-                "assigned": "callcenter"
-            },
-            "requestFragment": {
-                "project": "APP",
-                "workflow": "Mobile",
-                "subject": "Запрос видео фрагмента",
-                "catalog": "Видео фрагмент",
-                "assigned": "cctv-managers"
-            },
-            "removeAddress": {
-                "project": "APP",
-                "workflow": "Mobile",
-                "subject": "Удаление адреса из приложения",
-                "catalog": "Работа с адресами",
-                "assigned": "callcenter"
-            },
-            "connectServicesNoCommon": {
-                "project": "APP",
-                "workflow": "Mobile",
-                "subject": "Подключение услуг (нет общедомовых)",
-                "catalog": "Услуги",
-                "assigned": "callcenter"
-            },
-            "connectServicesHasCommon": {
-                "project": "APP",
-                "workflow": "Mobile",
-                "subject": "Подключение услуг (есть общедомовые)",
-                "catalog": "Услуги",
-                "assigned": "callcenter"
-            },
-            "connectServicesNoNetwork": {
-                "project": "APP",
-                "workflow": "Mobile",
-                "subject": "Подключение услуг (нет присутствия)",
-                "catalog": "Услуги",
-                "assigned": "callcenter"
-            },
-            "requestQRCodeOffice": {
-                "project": "APP",
-                "workflow": "Mobile",
-                "subject": "QR-код",
-                "catalog": "Услуги",
-                "assigned": "office",
-                "_cf_qr_delivery": "Самовывоз"
-            },
-            "requestQRCodeCourier": {
-                "project": "APP",
-                "workflow": "Mobile",
-                "subject": "QR-код",
-                "catalog": "Услуги",
-                "assigned": "office",
-                "_cf_qr_delivery": "Курьер"
-            },
-            "requestCredentials": {
-                "project": "APP",
-                "workflow": "Mobile",
-                "subject": "Напоминание логина/пароля",
-                "catalog": "Договор",
-                "assigned": "callcenter"
-            }
+        "requestQRCodeOffice": {
+            "project": "APP",
+            "workflow": "Mobile",
+            "subject": "QR-код",
+            "catalog": "Услуги",
+            "assigned": "office",
+            "_cf_qr_delivery": "Самовывоз"
+        },
+        "requestQRCodeCourier": {
+            "project": "APP",
+            "workflow": "Mobile",
+            "subject": "QR-код",
+            "catalog": "Услуги",
+            "assigned": "office",
+            "_cf_qr_delivery": "Курьер"
+        },
+        "requestCredentials": {
+            "project": "APP",
+            "workflow": "Mobile",
+            "subject": "Напоминание логина/пароля",
+            "catalog": "Договор",
+            "assigned": "callcenter"
         }
     }
-}
 ```
 ## Client Config
 In client config these modules should be included:
