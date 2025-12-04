@@ -156,6 +156,9 @@ More information about video stream parameters can be found in the [API document
 > [!IMPORTANT]  
 > The intercom that you are adding to the system for the first time MUST be reset to factory settings!
 
+#### Bas-IP AA-07FB
+Download the [BASIP UKEY app](https://basip.atlassian.net/wiki/spaces/BASIPUKEY/overview) to configure the internal RFID reader. Set the output interface to **Wiegand-58** and enable **Wiegand inversion**. After applying the settings, **disconnect from the reader**, otherwise it will not transmit the key to the intercom.
+
 #### Akuvox R20A
 Before adding the intercom, you need to login to the device's WEB interface using "admin" / "admin". The device will ask you to enter a new password (this cannot be skipped). Enter a password that meets the requirements and **remember it**. Then, go to the "Settings/HTTP API" tab and select **digest authorization mode**. After that, you can add the device **with the same password that you set using the device's WEB interface**.
 
