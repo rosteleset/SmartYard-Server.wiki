@@ -175,7 +175,7 @@ When using firmware **older than version 2024.08**, manual configuration of the 
 If you want to use a custom image, a default image, or cyclic text, set them directly through the device's WEB interface. The autoconfigurator will skip these three display types, and your settings will remain unchanged.
 
 #### Sputnik Cloud
-* URL - Cloud API URL (usually https://api.sputnik.systems/query/). At the end, you need to add the device serial number (motherboard ID).
+* URL - Cloud API URL (https://api.sputnik.systems/query/). At the end of the line you must add the device serial number (motherboard ID).
 * Credentials - your JWT token.
 
 ![sputnik_config](https://github.com/rosteleset/SmartYard-Server/assets/48365683/1df0f2c9-40e3-473b-81a0-d11de41591e3)
