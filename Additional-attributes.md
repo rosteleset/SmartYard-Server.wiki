@@ -5,7 +5,7 @@ Both intercoms and cameras have an [**Extended**](https://github.com/user-attach
 One apartment with the specified SIP number will be assigned to the intercom. This option is used when a single-subscriber intercom must be associated with several apartments, allowing you to specify which apartment should receive the call when the button is pressed.
 
 > [!WARNING]
-> Use only with single-subscriber devices!
+> Use only with [single-subscriber](https://github.com/rosteleset/SmartYard-Server/wiki/Devices#single-subscriber) devices!
 
 Call to the concierge:
 ```json
