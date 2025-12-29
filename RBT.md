@@ -158,6 +158,9 @@ More information about video stream parameters can be found in the [API document
 > [!IMPORTANT]  
 > The intercom that you are adding to the system for the first time MUST be reset to factory settings!
 
+Adding an intercom requires entering the device URL and a password. This password will be automatically set on the device, so the device **must be reset to factory settings** first. Some model-specific details are explained below the screenshot.
+<img width="797" height="820" alt="add_intercom" src="https://github.com/user-attachments/assets/684302f6-6aef-4452-b27b-d2cef07744b3" />
+
 #### Bas-IP AA-07FB
 Download the [BASIP UKEY app](https://basip.atlassian.net/wiki/spaces/BASIPUKEY/overview) to configure the internal RFID reader. Set the output interface to **Wiegand-58** and enable **Wiegand inversion**. After applying the settings, **disconnect from the reader**, otherwise it will not transmit the key to the intercom.
 
