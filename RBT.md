@@ -159,6 +159,7 @@ More information about video stream parameters can be found in the [API document
 > The intercom that you are adding to the system for the first time MUST be reset to factory settings!
 
 Adding an intercom requires entering the device URL and a password. This password will be automatically set on the device, so the device **must be reset to factory settings** first. Some model-specific details are explained below the screenshot.
+
 <img width="797" height="820" alt="add_intercom" src="https://github.com/user-attachments/assets/684302f6-6aef-4452-b27b-d2cef07744b3" />
 
 #### Bas-IP AA-07FB
