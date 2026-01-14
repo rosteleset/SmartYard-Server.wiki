@@ -84,6 +84,33 @@ Reload PJSIP:
 sudo asterisk -x "module reload res_pjsip"
 ```
 
+# Call to additional numbers
+In the apartment settings, you can specify an additional dial string. Below is an example of how to configure a SIP gateway for calling analog handsets.
+
+<img width="803" height="755" alt="additional_dial_string" src="https://github.com/user-attachments/assets/a9a88288-dc0d-4c7f-b9f9-1c6fd4758be1" />
+
+Place the configuration file in `/etc/asterisk/phones/*.conf`. For example:
+```
+; /etc/asterisk/phones/sip-gw.conf
+
+[sip-gw]
+type = aor
+contact = sip:192.168.13.82:5060
+
+[sip-gw]
+type = endpoint
+context = default
+disallow = all
+allow = alaw
+direct_media = no
+aors = sip-gw
+```
+
+Reload PJSIP:
+```bash
+sudo asterisk -x "module reload res_pjsip"
+```
+
 # Logs
 Enable logs, edit file and restart asterisk service
 /etc/asterisk/logger.conf
