@@ -390,7 +390,7 @@ In **mobile** section add:
 In **backends** section add configuration parameters, replacing where required with your values (i.e **mqtt**, **tt_url** and later **tt_token**):
 ```json
     "tt": {
-        "backend": "mongo"
+        "backend": "internal"
     },
     "tt_journal": {
         "backend": "clickhouse"
