@@ -22,7 +22,7 @@
 ## Controllers | relays | ACS
 | Vendor     | Model                                                                              | Recommended FW                                   | Note                                                                                                                                                                                          |
 |------------|------------------------------------------------------------------------------------|--------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Silines    | [RODOS-8](https://silines.ru/rodos-8)                                              | Any stable                                       | |
+| Silines    | [RODOS](https://silines.ru/ethernet/internet-relay/)                               | Any stable                                       | RODOS-8 and RODOS-9 have been tested, but the entire product line should be supported. |
 
 ## Client intercoms
 | Vendor | Model | Notes                                                                                                                                                                                     |
