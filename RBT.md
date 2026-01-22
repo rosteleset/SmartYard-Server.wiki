@@ -96,7 +96,7 @@ Reload nginx config.
 See the corresponding question/answer in the FALPRS section if you have RBT and FALPRS on different servers.
 
 ### Q: What kind of cameras does RBT support for license plate recognition?
-**A:** You can find the list of supported cameras [here](https://github.com/rosteleset/SmartYard-Server/wiki/Devices#cameras).
+**A:** You can find the list of supported cameras [here](https://github.com/rosteleset/SmartYard-Server/wiki/Devices#cameras)
 
 ### Q: How to set up a camera to recognize license plates?
 **A:** Please follow the instructions below:
