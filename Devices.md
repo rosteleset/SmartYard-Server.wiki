@@ -31,6 +31,13 @@
 | Beward | [SM700](https://www.beward.ru/katalog/ip-videodomofony/ustrojstva/sm700/)<br>[SM700W](https://www.beward.ru/katalog/ip-videodomofony/ustrojstva/sm700w/)                                     ||
 | Bas-IP | [AZ-07L](https://www.bas-ip.ru/catalog/intercoms/az-07l-white-black/) | Install the Teledom application on your device
 
+## Cameras
+|Vendor|Model|Recommended FW|
+|-|-|-|
+|Brovotech|[IPC-MG7-5x60](https://www.brovotech.com/products/8mp-5mp-4mp-2mp-fixed-bullet-eizsense-network-camera)<br/>[IPC-MG7-3x60](https://www.brovotech.com/products/8mp-5mp-2mp-fixed-bullet-value-ir-network-camera)|Any stable|
+|iPera|[iFLOW F-IC-2146CM](https://iflow-tech.ru/products/videocamery/ip-cameri-lite-eco-value/f-ic-2146cm-2-8mm/?sphrase_id=24497)|Any stable|
+|OMNY|[BASE ViBe8EZ-WDS 27135](https://shop.nag.ru/catalog/16713.ip-videonablyudenie/40177.ip-videokamery/89626.omny-vibe8ez-wds-c-27135)|IPCAM_V4.06.62.251024|
+
 # Smart configurator
 > [!WARNING]
 > If you manually change any settings on the device (especially the settings described below), this means that you fully understand what you are doing and understand that these settings can be overwritten by the autoconfigurator.
