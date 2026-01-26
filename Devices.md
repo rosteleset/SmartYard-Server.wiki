@@ -118,3 +118,6 @@ class iscomx1plus extends \hw\ip\domophone\is\iscomx1plus
     }
 }
 ```
+
+# Requirements for device integration
+Coming soon
