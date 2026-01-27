@@ -142,3 +142,6 @@ If the device supports calls to analog handsets it also needs API for:
 * Analog numbers for apartments. It may be represented in a matrix format, where the tens and units define the row and column, and the intersection corresponds to the called apartment. Alternatively, they may be represented as a numeric value in the apartment settings or the dialplan. In this case, the number represents the port on the commutator to which the apartment’s analog handset is connected.
 * Analog levels. The device may provide options for correction of threshold levels used to detect the line state (on-hook, off-hook, door open button pressed). Thresholds are typically expressed as voltage values or in arbitrary units.
 * Analog line diagnostics. The device may provide the ability to retrieve the state of the analog line to an apartment's handset for the purpose of remote diagnosis. The state may be reported as voltage measurements and/or as a textual representation of the current line state (on-hook, off-hook, door open button pressed).
+
+### Required messages for the event service
+Coming soon...
