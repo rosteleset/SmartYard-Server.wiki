@@ -120,4 +120,4 @@ class iscomx1plus extends \hw\ip\domophone\is\iscomx1plus
 ```
 
 # Requirements for device integration
-For full integration, the device must expose an **API** and be able to **send events** in real time to a remote host (with syslog being the preferred mechanism, although other mechanisms, such as HTTP, are acceptable).
+For full integration, the device must expose an API and send events in real time to a remote host. Syslog is the preferred mechanism, but other mechanisms, such as HTTP, are also acceptable. The device must support RTSP and provide a current camera snapshot on request. These general requirements apply to both the camera and the outdoor intercom. The more detailed description is provided below.
