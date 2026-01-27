@@ -120,4 +120,4 @@ class iscomx1plus extends \hw\ip\domophone\is\iscomx1plus
 ```
 
 # Requirements for device integration
-Coming soon
+For full integration, the device must expose an **API** and be able to **send events** in real time to a remote host (with syslog being the preferred mechanism, although other mechanisms, such as HTTP, are acceptable).
