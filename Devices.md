@@ -120,4 +120,25 @@ class iscomx1plus extends \hw\ip\domophone\is\iscomx1plus
 ```
 
 # Requirements for device integration
+
 For full integration, the device must expose an API and send events in real time to a remote host. Syslog is the preferred mechanism, but other mechanisms, such as HTTP, are also acceptable. The device must support RTSP and provide a current camera snapshot on request. These general requirements apply to both the camera and the outdoor intercom. The more detailed description is provided below.
+
+API requirements:
+* Trigger relay(s) on request. This functionality is used for door unlocking via the [mobile app](https://github.com/rosteleset/SmartYard-Android) or [FALPRS](https://github.com/rosteleset/falprs).
+* Retrieve a snapshot on request. Used by [face and license plate recognition system](https://github.com/rosteleset/falprs).
+* Change the default administrator password.
+* Event (syslog) server settings. The device must allow configuring the server URL and port for message forwarding.
+* NTP server settings.
+* SIP account settings. Optionally, the device may provide settings for a STUN server.
+* DTMF codes to trigger relay(s) during a SIP call.
+* Text on display.
+* Free passage mode. A mode in which the locks remain unlocked for a long time.
+* Prefix mode (gate mode) settings. The device must provide a prefix dialing mode when serving multiple buildings with identical apartment numbers, or must support dialing numbers using delimiters (#, *) to distinguish the building number from the apartment number.
+* RFID key list operations.
+* Apartment settings. The device must allow reading and editing the list of apartments. Typically, each apartment record includes an apartment number, a SIP number for calls, and a personal access code (our system supports **only five-digit codes**). The listed settings may not necessarily belong to an apartment entity and can represent separate entities.
+
+If the device supports calls to analog handsets it also needs API for:
+* Coordinate-matrix commutator (analog system) model.
+* Analog numbers for apartments. It may be represented in a matrix format, where the tens and units define the row and column, and the intersection corresponds to the called apartment. Alternatively, they may be represented as a numeric value in the apartment settings or the dialplan. In this case, the number represents the port on the commutator to which the apartment’s analog handset is connected.
+* Analog levels. The device may provide options for correction of threshold levels used to detect the line state (on-hook, off-hook, door open button pressed). Thresholds are typically expressed as voltage values or in arbitrary units.
+* Analog line diagnostics. The device may provide the ability to retrieve the state of the analog line up to an individual subscriber handset for the purpose of remote fault diagnosis. The state may be reported as voltage measurements and/or as a textual representation of the current line condition (on-hook, off-hook, door open button pressed).
