@@ -23,7 +23,7 @@
 | Akuvox | [E12S / E12W](https://knowledge.akuvox.com/docs/akuvox-e12-series-door-phone-administrator-guide) | [12.30.2.102 (v1.0)](https://knowledge.akuvox.com/docs/e12-firmware)<br>[312.30.10.9 (v2.0)](https://knowledge.akuvox.com/docs/e12-v20-firmware) | We recommend using a v2.0 device: it has better sound and image and it is more stable.  |
 |        | [R20A](https://knowledge.akuvox.com/docs/r20-door-phone-admin-guide) | [320.30.11.53 (v5.0)](https://knowledge.akuvox.com/docs/sv823320-version) | Only v5.0 has been tested.<br>Please read the [instructions](https://github.com/rosteleset/SmartYard-Server/wiki/RBT#akuvox-r20a) for adding a device to the system! |
 
-## Controllers | relays | ACS
+## Controllers | relays
 | Vendor     | Model                                                                              | Recommended FW                                   | Note                                                                                                                                                                                          |
 |------------|------------------------------------------------------------------------------------|--------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Silines    | [RODOS](https://silines.ru/ethernet/internet-relay/)                               | Any stable                                       | RODOS-8 and RODOS-9 have been tested, but the entire product line should be supported. |
