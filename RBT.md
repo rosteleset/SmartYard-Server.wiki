@@ -244,6 +244,7 @@ add stub url from your media server
 
 # Server config
 ## DVR
+use static token or secure_toekn
 ```
 ...
 "dvr": {
@@ -254,6 +255,7 @@ add stub url from your media server
                     "type": "flussonic",
                     "url": "https://video.server.hostname:8443",
                     "token": "EexioRahKua9ohKeboox5Se4Beenieca",
+                    "secure_token": "ooTohshahphooj4equ2ahxo4ihohgien",
                     "hlsMode": "mpegts"
                 }
             ],
