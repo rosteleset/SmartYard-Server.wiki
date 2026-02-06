@@ -1,4 +1,7 @@
 # List of compatible devices
+> [!WARNING]
+> There is no guarantee that a device not included in the list will function correctly — even if it's from the same vendor and is partially or fully compatible at the API level.
+
 ## Outdoor intercoms
 ### Multisubscriber
 | Vendor     | Model                                                                              | Recommended FW                          | Note                                                                                                                                                                                          |
