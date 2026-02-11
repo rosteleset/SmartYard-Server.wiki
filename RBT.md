@@ -636,6 +636,48 @@ edit flat, set "door opening code" to ``00000`` for hide this feature in mobile 
 
 ![image](https://github.com/user-attachments/assets/917452d1-ba06-4565-89b5-2adc49307afe)
 
+# Import RFID keys from file
+make csv file: UID, flat nuber
+```csv
+00000079EB8CB3,4004
+00000079F087A3,4004
+00000079D4C433,4004
+00000079FECED3,4004
+00000079E3EAC3,4004
+0000007A0D4623,4004
+00000079C24243,4004
+00000079C0F723,4004
+0000007A0EFDD3,4004
+00000079FDEF23,4004
+00000079EEDAC3,4004
+00000079F1B103,4004
+00000079FABAD3,4004
+00000079CA27A3,4004
+
+```
+
+copy to /opt/rbr/server
+import:
+```shell
+root@smartyard-demo:~# php /opt/rbt/server/cli.php households --rf-import=example.csv --house-id=3 --rf-first
+00000079EB8CB3 added into flat 4004
+00000079F087A3 added into flat 4004
+00000079D4C433 added into flat 4004
+00000079FECED3 added into flat 4004
+00000079E3EAC3 added into flat 4004
+0000007A0D4623 added into flat 4004
+00000079C24243 added into flat 4004
+00000079C0F723 added into flat 4004
+0000007A0EFDD3 added into flat 4004
+00000079FDEF23 added into flat 4004
+00000079EEDAC3 added into flat 4004
+00000079F1B103 added into flat 4004
+00000079FABAD3 added into flat 4004
+00000079CA27A3 added into flat 4004
+14 key(s) imported
+
+```
+
 
 
 
