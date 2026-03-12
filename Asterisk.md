@@ -147,6 +147,9 @@ asterisk -x "module reload pbx_lua"
 1. Install fail2ban
 2. Configure asterisk [logs](https://github.com/rosteleset/SmartYard-Server/wiki/Asterisk#logs)
 3. Edit jail: /etc/fail2ban/jail.local 
+```shell
+vi /etc/fail2ban/jail.local
+```
 ```
 [DEFAULT]
 maxretry = 4
