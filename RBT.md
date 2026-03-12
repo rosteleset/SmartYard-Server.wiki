@@ -192,6 +192,15 @@ For city cameras, the **Name** field has the format: camera name/installation ad
 
 ![image](https://github.com/rosteleset/SmartYard-Server/assets/1862687/dc0958da-b16e-4be9-b2e8-d49694dbe6ca)
 
+#### Akuvox
+If you use an Akuvox intercom behind NAT (which we generally do not recommend), you must forward two external ports:
+
+- The first external port to internal port **80** for API communication.
+- The second external port to internal port **8080** for retrieving snapshots.
+
+The URL will then look like this:
+`http://1.2.3.4:46080/#camshotPort=46081`
+
 ## Custom token for camera
 ![image](https://github.com/user-attachments/assets/62e02a39-eda3-4961-bbe8-f3ec92e48fbf)
 
