@@ -167,7 +167,7 @@ logpath = /var/log/asterisk/fail2ban.log
 
 4. Restart fail2ban
 ```
-systemctl  restart fail2ban.service
+systemctl restart fail2ban.service
 ```
 
 5. Show status fail2ban
