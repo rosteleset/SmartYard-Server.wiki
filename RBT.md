@@ -390,7 +390,7 @@ This section describes what minimal changes need to be made to the server and cl
 ## Server Config
 In **mobile** section add:
 ```json
-  "issues_version": "2"
+"issues_version": "2"
 ```
 In **backends** section add configuration parameters, replacing where required with your values (i.e **mqtt**, **tt_url** and later **tt_token**):
 ```json
