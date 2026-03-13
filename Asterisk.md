@@ -121,7 +121,7 @@ full.log => debug,error,notice,verbose,warning
 ```
 Reload logger after modify config:
 ```
-asterisk -x "logger reload"
+asterisk -x "module reload logger"
 ```
 
 # PBX logs
