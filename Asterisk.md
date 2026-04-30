@@ -89,9 +89,9 @@ In the apartment settings, you can specify an additional dial string. Below is a
 
 <img width="803" height="755" alt="additional_dial_string" src="https://github.com/user-attachments/assets/a9a88288-dc0d-4c7f-b9f9-1c6fd4758be1" />
 
-Place the configuration file in `/etc/asterisk/phones/*.conf`. For example:
+Place the configuration file in `/etc/asterisk/trunks/*.conf`. For example:
 ```
-; /etc/asterisk/phones/sip-gw.conf
+; /etc/asterisk/trunks/sip-gw.conf
 
 [sip-gw]
 type = aor
