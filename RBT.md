@@ -156,7 +156,14 @@ Adding an intercom requires entering the device URL and a password. This passwor
 
 <img width="797" height="820" alt="add_intercom" src="https://github.com/user-attachments/assets/684302f6-6aef-4452-b27b-d2cef07744b3" />
 
-#### Bas-IP AA-07FB
+#### Bas-IP
+When adding a device, **always** use the `http://` prefix in the address.
+
+The device password **must** meet the security requirements:
+```
+Password must contain at least 1 uppercase Latin letter, 1 lowercase Latin letter, 1 digit, 1 special(!;*()_-+.,$&"№%:|@^), between 8 and 32 long
+```
+
 Download the [BASIP UKEY app](https://basip.atlassian.net/wiki/spaces/BASIPUKEY/overview) to configure the internal RFID reader. Set the output interface to **Wiegand-58** and enable **Wiegand inversion**. After applying the settings, **disconnect from the reader**, otherwise it will not transmit the key to the intercom.
 
 #### Akuvox R20A
