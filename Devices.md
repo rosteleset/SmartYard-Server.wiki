@@ -2,6 +2,9 @@
 > [!WARNING]
 > There is no guarantee that a device not included in the list will function correctly — even if it's from the same vendor and is partially or fully compatible at the API level.
 
+> [!IMPORTANT]
+> The latest firmware version may be ahead of the recommended version. Testing newer firmware releases and sharing feedback helps us update the recommended version faster.
+
 ## Outdoor intercoms
 ### Multisubscriber
 | Vendor     | Model                                                                              | Recommended FW                          | Note                                                                                                                                                                                          |
