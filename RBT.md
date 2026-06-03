@@ -174,6 +174,15 @@ API listens on port 85, so your URL will be ```http://<ip_address>:85```
 
 If you want to use a custom display image, you can put it in ```/opt/rbt/server/hw/ip/domophone/ufanet/assets/display_image.jpg``` and it will be applied during the first autoconfiguration. Make sure your image meets the [requirements](https://help-domovoy.tilda.ws/web_interface#:~:text=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0%20%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9).
 
+#### Ufanet Secret Mini
+API listens on port 85, so your URL will be ```http://<ip_address>:85```
+
+By default, when the call button is pressed on the intercom, the call is routed to the concierge (extension 9999). If you need the call to be directed to a specific apartment associated with the intercom, open the intercom settings in RBT, find the "Concierge" option, and set it to `Local/1000006237`, where `6237` is the apartment ID in RBT.
+
+This option may be required when the intercom is installed for a single apartment or a private house and the call should be directed to a specific subscriber.
+
+If the intercom is used as a SIP adapter for intercepting analog calls, you must configure the coordinate-matrix system type, its operating mode, and the apartment number range on the intercom yourself. RBT will not change these settings.
+
 #### Rubetek RV-3434
 When using firmware **older than version 2024.08**, manual configuration of the discrete output logic is required (custom situation command -> Switch OFF). **Do this before adding intercom to RBT!**
 
