@@ -181,7 +181,7 @@ By default, when the call button is pressed on the intercom, the call is routed 
 
 This option may be required when the intercom is installed for a single apartment or a private house and the call should be directed to a specific subscriber.
 
-If the intercom is used as a SIP adapter for intercepting analog calls, you must configure the coordinate-matrix system type, its operating mode, and the apartment number range on the intercom yourself. RBT will not change these settings.
+If the intercom is used as a SIP adapter for intercepting analog calls, you must configure the coordinate-matrix system type, its operating mode, and the apartment number range on the intercom yourself. Autoconfigurator will not change these settings.
 
 #### Rubetek RV-3434
 When using firmware **older than version 2024.08**, manual configuration of the discrete output logic is required (custom situation command -> Switch OFF). **Do this before adding intercom to RBT!**
