@@ -413,9 +413,6 @@ In **backends** section add configuration parameters, replacing where required w
     "tt": {
         "backend": "internal"
     },
-    "tt_journal": {
-        "backend": "clickhouse"
-    },
     "files": {
         "backend": "mongo"
     },
