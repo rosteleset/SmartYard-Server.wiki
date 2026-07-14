@@ -32,10 +32,11 @@
 | Ufanet | [SECRET MINI M2](https://help-domovoy.tilda.ws/sm2_1) | [2.6.03.11](https://secretapi.ufanet.ru/ru/projmini) | Read the [details](https://github.com/rosteleset/SmartYard-Server/wiki/RBT#ufanet-secret-mini) of adding and operating the device. |
 |        | [SECRET SOLO](https://help-domovoy.tilda.ws/sm_solo) | 2.6.02.12 | Read the [details](https://github.com/rosteleset/SmartYard-Server/wiki/RBT#ufanet-secret-solo) of adding and operating the device. |
 
-## Controllers | relays
+## Controllers, relays
 | Vendor     | Model                                                                              | Recommended FW                                   | Note                                                                                                                                                                                          |
 |------------|------------------------------------------------------------------------------------|--------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Silines    | [RODOS](https://silines.ru/ethernet/internet-relay/)                               | Any stable                                       | RODOS-8 and RODOS-9 have been tested, but the entire product line should be supported. |
+| Ufanet     | SECRET MOLE | 1.0.5.0 | |
 
 ## Client intercoms
 | Vendor | Model | Notes                                                                                                                                                                                     |
