@@ -38,6 +38,7 @@
 |------------|------------------------------------------------------------------------------------|--------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Silines    | [RODOS](https://silines.ru/ethernet/internet-relay/)                               | Any stable                                       | RODOS-8 and RODOS-9 have been tested, but the entire product line should be supported. |
 | Ufanet     | SECRET MOLE | 1.0.5.0 | |
+| Bas-IP     | [CR-02BD](https://bas-ip.ru/catalog/access-control/cr-02bd-black) | [3.13.4](https://cdn.bas-ip.com/firmware/manual/access-controllers/) | No syslog support. As a result, there will be no event log in the mobile app (except for door openings triggered from the app). <br> Please read the [instructions](https://github.com/rosteleset/SmartYard-Server/wiki/RBT#bas-ip) for adding a device to the system! |
 
 ## Client intercoms
 | Vendor | Model | Notes                                                                                                                                                                                     |
