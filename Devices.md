@@ -23,6 +23,7 @@
 |            | [AA-14FB](https://bas-ip.ru/catalog/panels/aa-14fbis-silver)   | [4.0.0](https://cdn.bas-ip.com/firmware/manual/multiapartment-panels/)  | For motion detection use an external sensor, connected to the door sensor (DS) pins. <br> Please read the [instructions](https://github.com/rosteleset/SmartYard-Server/wiki/RBT#bas-ip) for adding a device to the system! |
 | Akuvox     | [S532](https://knowledge.akuvox.com/docs/akuvox-s532-door-phone-administrator-guide) | [532.30.10.278](https://knowledge.akuvox.com/v1/docs/s532-firmware) | Make sure the port is [forwarded](https://github.com/rosteleset/SmartYard-Server/blob/main/install/11.event.md#akuvox-omny) in the firewall to receive syslog events. |
 | Omny       | [VDP-10L](https://shop.nag.ru/catalog/33911.ip-domofoniya/33912.vyzyvnye-paneli-domofonov/86843.omny-vdp-10l) | [532.143.110.31](https://data.nag.wiki/OMNY/Firmware/Intercom/VDP-10L/) | Make sure the port is [forwarded](https://github.com/rosteleset/SmartYard-Server/blob/main/install/11.event.md#akuvox-omny) in the firewall to receive syslog events. |
+|            | [VDP-10M](https://shop.nag.ru/product/86842.omny-vdp-10m) | [320.143.10.233](https://data.nag.wiki/OMNY/Firmware/Intercom/VDP-10M/) | |
 
 ### Single subscriber
 | Vendor | Model                                                                                                           | Recommended FW                           | Note |
