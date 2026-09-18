@@ -33,6 +33,7 @@
 |        | [R20A](https://knowledge.akuvox.com/docs/r20-door-phone-admin-guide) | [320.30.11.53 (v5.0)](https://knowledge.akuvox.com/docs/sv823320-version) | Only v5.0 has been tested.<br>Please read the [instructions](https://github.com/rosteleset/SmartYard-Server/wiki/RBT#akuvox-r20a) for adding a device to the system! |
 | Ufanet | [SECRET MINI M2](https://help-domovoy.tilda.ws/sm2_1) | [2.6.03.11](https://secretapi.ufanet.ru/ru/projmini) | Read the [details](https://github.com/rosteleset/SmartYard-Server/wiki/RBT#ufanet-secret-mini) of adding and operating the device. |
 |        | [SECRET SOLO](https://help-domovoy.tilda.ws/sm_solo) | 2.6.02.12 | Read the [details](https://github.com/rosteleset/SmartYard-Server/wiki/RBT#ufanet-secret-solo) of adding and operating the device. |
+| Omny   | [VDP-10S](https://shop.nag.ru/product/86844.omny-vdp-10s) | [312.143.10.121](https://data.nag.wiki/OMNY/Firmware/Intercom/VDP-10S/) | |
 
 ## Controllers, relays
 | Vendor     | Model                                                                              | Recommended FW                                   | Note                                                                                                                                                                                          |
