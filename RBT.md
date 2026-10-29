@@ -394,7 +394,7 @@ a2 pcmu mono (64kbps)
 v1 h264 1280x720 (689kbps)  
 
 ```
-stream uezdnaya4p7-test {
+stream fs_example_transcoding_audio {
   input rtsp://admin:blabla@192.168.13.104/av0_0;
   dvr @DVR_5D 1d;
   transcoder vb=copy ab=copy acodec=aac atrack=1 ab=64k acodec=pcmu atrack=1;
