@@ -381,6 +381,23 @@ stream rbt-demo-000001 {
 }
 
 ```
+Flussonic strram transcoding example
+input
+v1 h264 1280x720 (684kbps)
+a1 aac mono (27kbps)
+
+output
+a1 aac mono (27kbps)
+a2 pcmu mono (64kbps)
+v1 h264 1280x720 (689kbps)
+
+```
+stream uezdnaya4p7-test {
+  input rtsp://admin:blabla@192.168.13.104/av0_0;
+  dvr @DVR_5D 1d;
+  transcoder vb=copy ab=copy acodec=aac atrack=1 ab=64k acodec=pcmu atrack=1;
+}
+```
 ### Forpost example
 
 ## Geocoder
