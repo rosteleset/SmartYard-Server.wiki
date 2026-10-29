@@ -382,14 +382,14 @@ stream rbt-demo-000001 {
 
 ```
 Flussonic strram transcoding example
-input
-v1 h264 1280x720 (684kbps)
-a1 aac mono (27kbps)
+input  
+v1 h264 1280x720 (684kbps)  
+a1 aac mono (27kbps)  
 
-output
-a1 aac mono (27kbps)
-a2 pcmu mono (64kbps)
-v1 h264 1280x720 (689kbps)
+output  
+a1 aac mono (27kbps)  
+a2 pcmu mono (64kbps)  
+v1 h264 1280x720 (689kbps)  
 
 ```
 stream uezdnaya4p7-test {
