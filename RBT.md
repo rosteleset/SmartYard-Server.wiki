@@ -382,6 +382,8 @@ stream rbt-demo-000001 {
 
 ```
 # Flussonic stream transcoding example
+<img width="944" height="320" alt="image" src="https://github.com/user-attachments/assets/3c35267b-b8b1-4cb9-9388-1e253839c878" />
+
 input  
 v1 h264 1280x720 (684kbps)  
 a1 aac mono (27kbps)  
