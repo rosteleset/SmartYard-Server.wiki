@@ -381,7 +381,7 @@ stream rbt-demo-000001 {
 }
 
 ```
-Flussonic strram transcoding example
+# Flussonic stream transcoding example
 input  
 v1 h264 1280x720 (684kbps)  
 a1 aac mono (27kbps)  
