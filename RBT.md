@@ -638,13 +638,13 @@ Edit server config:
 server/config/config.json
 ```
 "mobile": {
-        "web_server_base_path": "https://rbt-demo.lanta.me",
+        "web_server_base_path": "https://rbt.sesameware.com",
         "payments": true,
-        "payments_url": "https://rbt-demo.lanta.me/example/domofon/index.html",
+        "payments_url": "https://rbt.sesameware.com/example/domofon/index.html",
         "city_cams": true,
         "support_phone": "+7(1234)567890",
         "chat": true,
-        "chat_url": "https://chat.integracio.ru/EXAMPLE_SECURE_TOKEN/rbt-demo.lanta.me/ru",
+        "chat_url": "https://chat.integracio.ru/EXAMPLE_SECURE_TOKEN/rbt.sesameware.com/ru",
         "phonePattern": "7 (###) ###-##-##",
         "tt_project": "TDM",
         "tt_workflow": "mobile",
@@ -661,14 +661,14 @@ Edit server config:
 server/config/config.json
 ```
 "mobile": {
-        "web_server_base_path": "https://rbt-demo.lanta.me",
+        "web_server_base_path": "https://rbt.sesameware.com",
         "payments": true,
-        "payments_url": "https://rbt-demo.lanta.me/example/domofon/index.html",
+        "payments_url": "https://rbt.sesameware.com/example/domofon/index.html",
         "city_cams": true,
         "support_phone": "+7(1234)567890",
         "chat": true,
         "talk_me_id": "EXAMPLE_TALKME_CHAT_ID",
-        "talk_me_domain": "rbt-demo.lanta.me",
+        "talk_me_domain": "rbt.sesameware.com",
         "talk_me_token": "EXAMPLE_TALKME_TOKEN",
         "phonePattern": "7 (###) ###-##-##",
         "tt_project": "TDM",
