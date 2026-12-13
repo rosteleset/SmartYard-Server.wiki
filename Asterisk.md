@@ -112,17 +112,25 @@ sudo asterisk -x "module reload res_pjsip"
 ```
 
 # Logs
-Enable logs, edit file and restart asterisk service
-/etc/asterisk/logger.conf
-```
+Add the log channels to the existing `[logfiles]` section of
+`/etc/asterisk/logger.conf`:
+
+```ini
 [logfiles]
 fail2ban.log => notice
-full.log => debug,error,notice,verbose,warning
+full.log => error,notice,verbose,warning
 ```
-Reload logger after modify config:
+
+Reload only the logger. Asterisk does not need to be restarted:
+
+```sh
+asterisk -rx 'logger reload'
 ```
-asterisk -x "module reload logger"
-```
+
+If logrotate manages these files, check its existing `postrotate` hook. It
+must run `/usr/sbin/asterisk -rx 'logger reload'` with plain ASCII quotes so
+Asterisk reopens the active files. For a stanza covering multiple log files,
+`sharedscripts` runs the hook once per rotation. Keep the hook's errors visible.
 
 # PBX logs
 Enable PBX logs, edit file `/etc/asterisk/config.lua` set log.outfile
@@ -144,41 +152,42 @@ asterisk -x "module reload pbx_lua"
 ```
 
 ## fail2ban
-1. Install fail2ban
-2. Configure asterisk [logs](https://github.com/rosteleset/SmartYard-Server/wiki/Asterisk#logs)
-3. Edit jail: /etc/fail2ban/jail.local 
-```shell
-vi /etc/fail2ban/jail.local
-```
-```
-[DEFAULT]
-maxretry = 4
-findtime = 10
-bantime = 720
-action = firewallcmd-ipset
-ignoreip = 127.0.0.1/8
+Install Fail2ban and configure [Asterisk logging](#logs). Add the jail in
+`/etc/fail2ban/jail.d/asterisk.local`, or update the existing local jail:
 
+```ini
 [asterisk]
 enabled = true
 filter = asterisk
-action = iptables-allports[name=asterisk, protocol=all]
+backend = polling
 logpath = /var/log/asterisk/fail2ban.log
+maxretry = 4
+findtime = 10
+bantime = 720
 ```
 
-4. Restart fail2ban
-```
-systemctl restart fail2ban.service
-```
+Set a file backend explicitly: `backend = systemd` reads journald, not
+`logpath`. Use a firewall action supported by the host and verify it blocks
+the SIP transports in use, including UDP. For example, on an iptables host,
+`action = iptables-allports[name=asterisk, protocol=all]` in `[asterisk]`
+blocks offending IPs on all ports. Do not set a firewall action in `[DEFAULT]`
+just to configure this jail.
 
-5. Show status fail2ban
-```
+As root, validate the configuration and apply it:
+
+```sh
+fail2ban-client -t
+systemctl enable --now fail2ban
+fail2ban-client reload --restart asterisk
 fail2ban-client status asterisk
+```
 
-```
-6. Show banned IP address
-```
-iptables -L -v -n
-```
+Check that the jail lists `/var/log/asterisk/fail2ban.log` under `File list`
+rather than showing `Journal matches`. After log rotation, new notices must
+appear in `fail2ban.log`, not `fail2ban.log.1`. When the file contains actual
+rejected SIP registrations, verify that the filter matches them and that bans
+show up in the firewall. For the iptables example above, check with
+`iptables -nvL f2b-asterisk`.
 
 
 
